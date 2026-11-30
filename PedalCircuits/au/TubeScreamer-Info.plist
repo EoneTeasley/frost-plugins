@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key><string>en</string>
+	<key>CFBundleExecutable</key><string>FrostTubeScreamer</string>
+	<key>CFBundleIdentifier</key><string>com.frostmilano.tubescreamer</string>
+	<key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+	<key>CFBundleName</key><string>FrostTubeScreamer</string>
+	<key>CFBundlePackageType</key><string>BNDL</string>
+	<key>CFBundleShortVersionString</key><string>1.1.0</string>
+	<key>CFBundleVersion</key><string>1.1.0</string>
+	<key>CFBundleSignature</key><string>????</string>
+	<key>AudioComponents</key>
+	<array>
+		<dict>
+			<key>type</key><string>aufx</string>
+			<key>subtype</key><string>TS80</string>
+			<key>manufacturer</key><string>FrML</string>
+			<key>name</key><string>Frost: Tube Screamer circuit</string>
+			<key>description</key><string>The Ibanez Tube Screamer (TS808, TS9, TS10), simulated part by part from their schematics</string>
+			<key>version</key><integer>65792</integer>
+			<key>factoryFunction</key><string>tubescreamer_PedalAUFactory</string>
+			<key>sandboxSafe</key><true/>
+			<key>tags</key><array><string>Effects</string><string>Distortion</string></array>
+		</dict>
+	</array>
+</dict>
+</plist>

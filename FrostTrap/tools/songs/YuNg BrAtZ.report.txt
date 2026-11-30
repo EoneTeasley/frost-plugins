@@ -1,0 +1,39 @@
+XXXTENTACION - YuNg BrAtZ  ->  'YuNg BrAtZ' (SOUNDCLOUD)
+grid: 128.013 BPM (refit on 369 hits, scatter 8.6 ms), backbeat on 3 (half-time), bar 1 at 0.052 s, 54 bars; loop = bars 4-7, averaged over 6 repeats (bars 4, 8, 12, 16, 26, 30); 808 key E1
+GATE: 222 hit times over the repeats, 93% on a real hit, 2% of the stem's 198 drum onsets not played (12% of all 221 onsets), median offset -1.7 ms
+      not played, by sound: no cluster:10 cl1(unnamed):7 cl2(unnamed):6 cl11(snare):3
+      CONTROL (old invented beat on the same bars): 63% on a real hit, 73% not played
+      PASS (>= 3 repeats, >= 90% on a real hit, <= 20% of drum onsets not played, |offset| <= 10 ms, 15 points over the control)
+how each kind of hit was named (bands relative to the song's loudest cluster):
+  cluster  4:  102 hits  low 0.00 crack 0.05 hi 0.71 decay 0.02  raw hi/crack 21.73 low/crack 0.02 -> hat
+  cluster  3:   87 hits  low 0.00 crack 0.06 hi 1.00 decay 0.01  raw hi/crack 23.87 low/crack 0.01 -> hat
+  cluster 14:   29 hits  low 0.75 crack 0.20 hi 0.46 decay 0.02  raw hi/crack 3.43 low/crack 1.92 -> hat+kick
+  cluster  7:   28 hits  low 0.00 crack 0.07 hi 1.00 decay 0.12  raw hi/crack 20.76 low/crack 0.01 -> hat
+  cluster  8:   25 hits  low 0.00 crack 0.02 hi 0.55 decay 0.06  raw hi/crack 35.79 low/crack 0.02 -> hat
+  cluster  2:   23 hits  low 0.00 crack 0.01 hi 0.01 decay 0.16  raw hi/crack 2.21 low/crack 0.04 -> ignored
+  cluster 11:   21 hits  low 0.01 crack 0.98 hi 0.40 decay 0.04  raw hi/crack 0.61 low/crack 0.01 -> snare
+  cluster 12:   21 hits  low 1.00 crack 0.19 hi 0.01 decay 0.24  raw hi/crack 0.08 low/crack 2.75 -> kick
+  cluster  5:   16 hits  low 0.00 crack 0.05 hi 0.84 decay 0.88  raw hi/crack 23.09 low/crack 0.01 -> ohat
+  cluster 13:   16 hits  low 0.01 crack 0.14 hi 0.57 decay 0.01  raw hi/crack 6.25 low/crack 0.04 -> hat
+  cluster  1:   15 hits  low 0.01 crack 0.01 hi 0.02 decay 7.99  raw hi/crack 2.57 low/crack 0.32 -> ignored
+  cluster  6:   13 hits  low 0.00 crack 0.05 hi 0.78 decay 0.10  raw hi/crack 22.22 low/crack 0.03 -> hat
+  cluster  9:   12 hits  low 0.01 crack 1.00 hi 0.55 decay 1.24  raw hi/crack 0.81 low/crack 0.01 -> snare
+  cluster 10:    4 hits  low 0.00 crack 0.54 hi 0.03 decay 1.42  raw hi/crack 0.09 low/crack 0.00 -> snare
+the loop, one line per drum, a character per 32nd ('|' = beat; X loud x normal . soft; 3 = a triplet hit):
+  kick  bar 1: |--------|X-------|--------|--------
+  kick  bar 2: |X-------|----X---|--------|--------
+  kick  bar 3: |--------|X-------|--------|--------
+  kick  bar 4: |X-------|----X---|--------|--------
+  snare bar 1: |--------|--------|--------|--------
+  snare bar 2: |--------|--------|--------|--------
+  snare bar 3: |--------|--------|--------|--------
+  snare bar 4: |--------|--------|X-------|--------
+  hat   bar 1: |x---X---|----X---|x---X---|x---X-x-
+  hat   bar 2: |X---X---|x-------|----X-X-|X---x---
+  hat   bar 3: |x---x---|----X---|x---x---|x---x-X-
+  hat   bar 4: |X---X---|x-------|----x-X-|x---x---
+  ohat  bar 1: |--------|--------|--------|--------
+  ohat  bar 2: |--------|--------|--------|--------
+  ohat  bar 3: |--------|--------|--------|--------
+  ohat  bar 4: |--------|--------|--------|--------
+  808: 0.00b +0 x0.62  1.75b +0 x0.25  2.12b +12 x2.00  4.25b -1 x1.25  5.75b -1 x0.62  7.25b +0 x1.38  9.75b +12 x2.25  12.25b -1 x1.25  13.75b -1 x0.62  15.25b +0 x0.75

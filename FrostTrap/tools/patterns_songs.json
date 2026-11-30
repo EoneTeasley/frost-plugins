@@ -1,0 +1,2451 @@
+{
+ "_about": "Rhythms taken from records, v2 (2026-11-23), by tools/rx_song.py + tools/kit_song.py (see README 'Records, v2'). Each loop is averaged over repeats in the same place of the song's cycle, a hit kept where it plays in half of them; the 808 line is read from the bass stem with its root MIDI note (root) so the plugin plays it in the record's key; kit = the folder under kits/ holding each drum and the 808 cut from that record (kitRoot = the cut 808's own pitch, MIDI). v1 (2026-11-22, wrong sections, 808 in C, RIP Roach at 157.5) is attic/patterns_songs.v1-2026-11-22.json.",
+ "patterns": [
+  {
+   "name": "Look At Me!",
+   "style": "SOUNDCLOUD",
+   "source": "XXXTENTACION - Look At Me!",
+   "url": "https://www.youtube.com/watch?v=wJGcwEv7838",
+   "bpm": 138.998,
+   "bars": 4,
+   "t0": 12.08,
+   "from_bar": 21,
+   "repeats": [
+    21,
+    49,
+    53,
+    57,
+    61
+   ],
+   "key": "F1",
+   "root": 29,
+   "kit": "look-at-me",
+   "kitRoot": 29.25,
+   "ev": [
+    {
+     "lane": "b808",
+     "tick": 0,
+     "vel": 110,
+     "pitch": 0,
+     "len": 1536
+    },
+    {
+     "lane": "hat",
+     "tick": 0,
+     "vel": 124,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "hat",
+     "tick": 48,
+     "vel": 122,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "kick",
+     "tick": 96,
+     "vel": 127,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "snare",
+     "tick": 96,
+     "vel": 71,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "snare",
+     "tick": 192,
+     "vel": 124,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "hat",
+     "tick": 240,
+     "vel": 118,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "kick",
+     "tick": 384,
+     "vel": 122,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "snare",
+     "tick": 384,
+     "vel": 79,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "hat",
+     "tick": 432,
+     "vel": 118,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "ohat",
+     "tick": 480,
+     "vel": 126,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "snare",
+     "tick": 576,
+     "vel": 126,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "hat",
+     "tick": 624,
+     "vel": 126,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "hat",
+     "tick": 672,
+     "vel": 122,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "hat",
+     "tick": 720,
+     "vel": 126,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "hat",
+     "tick": 768,
+     "vel": 118,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "hat",
+     "tick": 816,
+     "vel": 127,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "kick",
+     "tick": 864,
+     "vel": 124,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "snare",
+     "tick": 864,
+     "vel": 76,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "snare",
+     "tick": 960,
+     "vel": 123,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "hat",
+     "tick": 1008,
+     "vel": 120,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "hat",
+     "tick": 1104,
+     "vel": 125,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "kick",
+     "tick": 1152,
+     "vel": 126,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "snare",
+     "tick": 1152,
+     "vel": 80,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "hat",
+     "tick": 1200,
+     "vel": 120,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "ohat",
+     "tick": 1248,
+     "vel": 127,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "snare",
+     "tick": 1344,
+     "vel": 127,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "hat",
+     "tick": 1392,
+     "vel": 126,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "kick",
+     "tick": 1440,
+     "vel": 123,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "snare",
+     "tick": 1440,
+     "vel": 78,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "hat",
+     "tick": 1488,
+     "vel": 119,
+     "pitch": 0,
+     "len": 0
+    }
+   ]
+  },
+  {
+   "name": "YuNg BrAtZ",
+   "style": "SOUNDCLOUD",
+   "source": "XXXTENTACION - YuNg BrAtZ",
+   "url": "https://www.youtube.com/watch?v=1TFZl8oz6Es",
+   "bpm": 128.013,
+   "bars": 4,
+   "t0": 0.0644,
+   "from_bar": 37,
+   "repeats": [
+    37,
+    41,
+    45
+   ],
+   "key": "F1",
+   "root": 29,
+   "kit": "yung-bratz",
+   "kitRoot": 28.9,
+   "ev": [
+    {
+     "lane": "b808",
+     "tick": 0,
+     "vel": 110,
+     "pitch": 0,
+     "len": 285
+    },
+    {
+     "lane": "kick",
+     "tick": 0,
+     "vel": 127,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "hat",
+     "tick": 48,
+     "vel": 112,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "hat",
+     "tick": 96,
+     "vel": 94,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "hat",
+     "tick": 144,
+     "vel": 112,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "snare",
+     "tick": 192,
+     "vel": 125,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "b808",
+     "tick": 285,
+     "vel": 110,
+     "pitch": 0,
+     "len": 132
+    },
+    {
+     "lane": "hat",
+     "tick": 288,
+     "vel": 105,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "snare",
+     "tick": 336,
+     "vel": 124,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "snare",
+     "tick": 432,
+     "vel": 127,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "b808",
+     "tick": 476,
+     "vel": 110,
+     "pitch": 0,
+     "len": 204
+    },
+    {
+     "lane": "hat",
+     "tick": 480,
+     "vel": 103,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "hat",
+     "tick": 528,
+     "vel": 105,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "ohat",
+     "tick": 576,
+     "vel": 127,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "hat",
+     "tick": 720,
+     "vel": 127,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "hat",
+     "tick": 768,
+     "vel": 100,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "kick",
+     "tick": 768,
+     "vel": 126,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "b808",
+     "tick": 769,
+     "vel": 110,
+     "pitch": 0,
+     "len": 286
+    },
+    {
+     "lane": "hat",
+     "tick": 816,
+     "vel": 120,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "hat",
+     "tick": 912,
+     "vel": 111,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "snare",
+     "tick": 960,
+     "vel": 115,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "hat",
+     "tick": 1008,
+     "vel": 113,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "b808",
+     "tick": 1055,
+     "vel": 110,
+     "pitch": 0,
+     "len": 132
+    },
+    {
+     "lane": "hat",
+     "tick": 1056,
+     "vel": 104,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "snare",
+     "tick": 1104,
+     "vel": 124,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "b808",
+     "tick": 1246,
+     "vel": 110,
+     "pitch": 0,
+     "len": 162
+    },
+    {
+     "lane": "hat",
+     "tick": 1248,
+     "vel": 106,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "hat",
+     "tick": 1440,
+     "vel": 101,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "hat",
+     "tick": 1488,
+     "vel": 112,
+     "pitch": 0,
+     "len": 0
+    }
+   ]
+  },
+  {
+   "name": "RIP Roach",
+   "style": "SOUNDCLOUD",
+   "source": "XXXTENTACION feat. Ski Mask the Slump God - RIP Roach",
+   "url": "https://www.youtube.com/watch?v=aFOxVm3Z9x8",
+   "bpm": 105.0,
+   "bars": 4,
+   "t0": 0.058,
+   "from_bar": 17,
+   "repeats": [
+    17,
+    21,
+    25,
+    29
+   ],
+   "key": "E1",
+   "root": 28,
+   "kit": "rip-roach",
+   "kitRoot": 27.75,
+   "ev": [
+    {
+     "lane": "b808",
+     "tick": 0,
+     "vel": 110,
+     "pitch": 0,
+     "len": 204
+    },
+    {
+     "lane": "kick",
+     "tick": 0,
+     "vel": 112,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "snare",
+     "tick": 0,
+     "vel": 45,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "hat",
+     "tick": 48,
+     "vel": 103,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "hat",
+     "tick": 96,
+     "vel": 127,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "hat",
+     "tick": 132,
+     "vel": 111,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "kick",
+     "tick": 144,
+     "vel": 116,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "snare",
+     "tick": 144,
+     "vel": 45,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "snare",
+     "tick": 192,
+     "vel": 121,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "kick",
+     "tick": 240,
+     "vel": 126,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "snare",
+     "tick": 240,
+     "vel": 45,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "b808",
+     "tick": 285,
+     "vel": 110,
+     "pitch": 0,
+     "len": 168
+    },
+    {
+     "lane": "ohat",
+     "tick": 288,
+     "vel": 83,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "ohat",
+     "tick": 360,
+     "vel": 127,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "kick",
+     "tick": 432,
+     "vel": 121,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "snare",
+     "tick": 432,
+     "vel": 45,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "b808",
+     "tick": 572,
+     "vel": 110,
+     "pitch": 0,
+     "len": 300
+    },
+    {
+     "lane": "hat",
+     "tick": 624,
+     "vel": 58,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "kick",
+     "tick": 672,
+     "vel": 115,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "ohat",
+     "tick": 672,
+     "vel": 65,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "snare",
+     "tick": 672,
+     "vel": 45,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "kick",
+     "tick": 768,
+     "vel": 118,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "snare",
+     "tick": 768,
+     "vel": 63,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "ohat",
+     "tick": 864,
+     "vel": 57,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "kick",
+     "tick": 912,
+     "vel": 123,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "snare",
+     "tick": 912,
+     "vel": 76,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "snare",
+     "tick": 960,
+     "vel": 124,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "kick",
+     "tick": 1008,
+     "vel": 127,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "snare",
+     "tick": 1008,
+     "vel": 45,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "ohat",
+     "tick": 1044,
+     "vel": 45,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "b808",
+     "tick": 1053,
+     "vel": 110,
+     "pitch": 0,
+     "len": 204
+    },
+    {
+     "lane": "ohat",
+     "tick": 1056,
+     "vel": 107,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "kick",
+     "tick": 1200,
+     "vel": 119,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "snare",
+     "tick": 1200,
+     "vel": 45,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "ohat",
+     "tick": 1248,
+     "vel": 82,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "snare",
+     "tick": 1296,
+     "vel": 127,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "b808",
+     "tick": 1340,
+     "vel": 110,
+     "pitch": 0,
+     "len": 192
+    },
+    {
+     "lane": "kick",
+     "tick": 1440,
+     "vel": 116,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "snare",
+     "tick": 1440,
+     "vel": 45,
+     "pitch": 0,
+     "len": 0
+    }
+   ]
+  },
+  {
+   "name": "Lemonade",
+   "style": "TRAP",
+   "source": "Gucci Mane - Lemonade",
+   "url": "https://www.youtube.com/watch?v=t-VmWl9iU3s",
+   "bpm": 141.999,
+   "bars": 4,
+   "t0": 0.1923,
+   "from_bar": 17,
+   "repeats": [
+    17,
+    25,
+    57,
+    77,
+    81,
+    109,
+    121
+   ],
+   "key": "G#1",
+   "root": 32,
+   "kit": "lemonade",
+   "kitRoot": 30.15,
+   "ev": [
+    {
+     "lane": "b808",
+     "tick": 0,
+     "vel": 110,
+     "pitch": -1,
+     "len": 287
+    },
+    {
+     "lane": "kick",
+     "tick": 0,
+     "vel": 117,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "kick",
+     "tick": 144,
+     "vel": 100,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "snare",
+     "tick": 192,
+     "vel": 119,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "b808",
+     "tick": 287,
+     "vel": 110,
+     "pitch": 0,
+     "len": 768
+    },
+    {
+     "lane": "kick",
+     "tick": 480,
+     "vel": 115,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "snare",
+     "tick": 576,
+     "vel": 127,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "kick",
+     "tick": 624,
+     "vel": 112,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "kick",
+     "tick": 768,
+     "vel": 117,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "kick",
+     "tick": 912,
+     "vel": 115,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "snare",
+     "tick": 960,
+     "vel": 125,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "b808",
+     "tick": 1056,
+     "vel": 110,
+     "pitch": 0,
+     "len": 189
+    },
+    {
+     "lane": "kick",
+     "tick": 1056,
+     "vel": 101,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "kick",
+     "tick": 1200,
+     "vel": 127,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "b808",
+     "tick": 1245,
+     "vel": 110,
+     "pitch": -1,
+     "len": 144
+    },
+    {
+     "lane": "hat",
+     "tick": 1248,
+     "vel": 127,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "kick",
+     "tick": 1248,
+     "vel": 110,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "b808",
+     "tick": 1390,
+     "vel": 110,
+     "pitch": -2,
+     "len": 144
+    },
+    {
+     "lane": "kick",
+     "tick": 1488,
+     "vel": 119,
+     "pitch": 0,
+     "len": 0
+    }
+   ]
+  },
+  {
+   "name": "Right Thurr",
+   "style": "2000s",
+   "source": "Chingy - Right Thurr",
+   "url": "https://www.youtube.com/watch?v=0T4gqGW4yTY",
+   "bpm": 92.105,
+   "bars": 4,
+   "t0": 0.542,
+   "from_bar": 1,
+   "repeats": [
+    1,
+    5,
+    9,
+    13,
+    17,
+    21,
+    25,
+    29,
+    33,
+    37,
+    41,
+    45,
+    61,
+    65,
+    69,
+    73,
+    77,
+    81,
+    85,
+    89
+   ],
+   "key": "D2",
+   "root": 38,
+   "kit": "right-thurr",
+   "kitRoot": 38.05,
+   "ev": [
+    {
+     "lane": "b808",
+     "tick": 0,
+     "vel": 110,
+     "pitch": 0,
+     "len": 72
+    },
+    {
+     "lane": "kick",
+     "tick": 0,
+     "vel": 127,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "snare",
+     "tick": 0,
+     "vel": 45,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "hat",
+     "tick": 48,
+     "vel": 119,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "snare",
+     "tick": 96,
+     "vel": 110,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "hat",
+     "tick": 120,
+     "vel": 127,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "snare",
+     "tick": 120,
+     "vel": 69,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "b808",
+     "tick": 142,
+     "vel": 110,
+     "pitch": 0,
+     "len": 60
+    },
+    {
+     "lane": "hat",
+     "tick": 192,
+     "vel": 122,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "hat",
+     "tick": 216,
+     "vel": 119,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "hat",
+     "tick": 240,
+     "vel": 103,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "kick",
+     "tick": 240,
+     "vel": 100,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "b808",
+     "tick": 262,
+     "vel": 110,
+     "pitch": -5,
+     "len": 36
+    },
+    {
+     "lane": "snare",
+     "tick": 288,
+     "vel": 126,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "b808",
+     "tick": 311,
+     "vel": 110,
+     "pitch": -5,
+     "len": 36
+    },
+    {
+     "lane": "snare",
+     "tick": 312,
+     "vel": 91,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "b808",
+     "tick": 362,
+     "vel": 110,
+     "pitch": -5,
+     "len": 36
+    },
+    {
+     "lane": "kick",
+     "tick": 384,
+     "vel": 114,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "snare",
+     "tick": 384,
+     "vel": 52,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "b808",
+     "tick": 398,
+     "vel": 110,
+     "pitch": 0,
+     "len": 60
+    },
+    {
+     "lane": "hat",
+     "tick": 432,
+     "vel": 117,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "snare",
+     "tick": 480,
+     "vel": 124,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "hat",
+     "tick": 504,
+     "vel": 126,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "snare",
+     "tick": 504,
+     "vel": 93,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "b808",
+     "tick": 526,
+     "vel": 110,
+     "pitch": 0,
+     "len": 72
+    },
+    {
+     "lane": "hat",
+     "tick": 576,
+     "vel": 122,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "hat",
+     "tick": 600,
+     "vel": 121,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "hat",
+     "tick": 624,
+     "vel": 105,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "kick",
+     "tick": 624,
+     "vel": 100,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "snare",
+     "tick": 672,
+     "vel": 125,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "b808",
+     "tick": 694,
+     "vel": 110,
+     "pitch": -4,
+     "len": 36
+    },
+    {
+     "lane": "snare",
+     "tick": 696,
+     "vel": 94,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "b808",
+     "tick": 742,
+     "vel": 110,
+     "pitch": -5,
+     "len": 36
+    },
+    {
+     "lane": "kick",
+     "tick": 768,
+     "vel": 124,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "snare",
+     "tick": 768,
+     "vel": 49,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "hat",
+     "tick": 816,
+     "vel": 118,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "snare",
+     "tick": 864,
+     "vel": 126,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "hat",
+     "tick": 888,
+     "vel": 125,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "snare",
+     "tick": 888,
+     "vel": 95,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "b808",
+     "tick": 911,
+     "vel": 110,
+     "pitch": 0,
+     "len": 60
+    },
+    {
+     "lane": "hat",
+     "tick": 960,
+     "vel": 120,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "hat",
+     "tick": 984,
+     "vel": 120,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "hat",
+     "tick": 1008,
+     "vel": 103,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "kick",
+     "tick": 1008,
+     "vel": 100,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "snare",
+     "tick": 1056,
+     "vel": 127,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "snare",
+     "tick": 1080,
+     "vel": 94,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "b808",
+     "tick": 1081,
+     "vel": 110,
+     "pitch": -5,
+     "len": 36
+    },
+    {
+     "lane": "b808",
+     "tick": 1130,
+     "vel": 110,
+     "pitch": -5,
+     "len": 24
+    },
+    {
+     "lane": "kick",
+     "tick": 1152,
+     "vel": 118,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "snare",
+     "tick": 1152,
+     "vel": 51,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "b808",
+     "tick": 1158,
+     "vel": 110,
+     "pitch": 0,
+     "len": 72
+    },
+    {
+     "lane": "hat",
+     "tick": 1200,
+     "vel": 117,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "snare",
+     "tick": 1248,
+     "vel": 124,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "hat",
+     "tick": 1272,
+     "vel": 126,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "snare",
+     "tick": 1272,
+     "vel": 92,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "b808",
+     "tick": 1294,
+     "vel": 110,
+     "pitch": 0,
+     "len": 72
+    },
+    {
+     "lane": "hat",
+     "tick": 1344,
+     "vel": 121,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "hat",
+     "tick": 1368,
+     "vel": 122,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "hat",
+     "tick": 1392,
+     "vel": 104,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "kick",
+     "tick": 1392,
+     "vel": 100,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "snare",
+     "tick": 1440,
+     "vel": 126,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "b808",
+     "tick": 1462,
+     "vel": 110,
+     "pitch": -4,
+     "len": 36
+    },
+    {
+     "lane": "snare",
+     "tick": 1464,
+     "vel": 95,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "b808",
+     "tick": 1514,
+     "vel": 110,
+     "pitch": 0,
+     "len": 24
+    }
+   ]
+  },
+  {
+   "name": "Crank That",
+   "style": "2000s",
+   "source": "Soulja Boy Tell'em - Crank That (Soulja Boy)",
+   "url": "https://www.youtube.com/watch?v=8UFIYGkROII",
+   "bpm": 139.998,
+   "bars": 4,
+   "t0": 14.9465,
+   "from_bar": 13,
+   "repeats": [
+    13,
+    45,
+    61,
+    77,
+    93,
+    109
+   ],
+   "key": "B1",
+   "root": 35,
+   "kit": "crank-that",
+   "kitRoot": 31.25,
+   "ev": [
+    {
+     "lane": "b808",
+     "tick": 0,
+     "vel": 110,
+     "pitch": -4,
+     "len": 91
+    },
+    {
+     "lane": "snap",
+     "tick": 0,
+     "vel": 67,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "b808",
+     "tick": 91,
+     "vel": 110,
+     "pitch": -4,
+     "len": 144
+    },
+    {
+     "lane": "snap",
+     "tick": 192,
+     "vel": 117,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "b808",
+     "tick": 238,
+     "vel": 110,
+     "pitch": -4,
+     "len": 144
+    },
+    {
+     "lane": "b808",
+     "tick": 382,
+     "vel": 110,
+     "pitch": 0,
+     "len": 120
+    },
+    {
+     "lane": "snap",
+     "tick": 384,
+     "vel": 101,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "snap",
+     "tick": 576,
+     "vel": 112,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "b808",
+     "tick": 666,
+     "vel": 110,
+     "pitch": 0,
+     "len": 120
+    },
+    {
+     "lane": "b808",
+     "tick": 858,
+     "vel": 110,
+     "pitch": 0,
+     "len": 120
+    },
+    {
+     "lane": "snap",
+     "tick": 960,
+     "vel": 119,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "b808",
+     "tick": 1146,
+     "vel": 110,
+     "pitch": 0,
+     "len": 120
+    },
+    {
+     "lane": "snap",
+     "tick": 1344,
+     "vel": 127,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "b808",
+     "tick": 1434,
+     "vel": 110,
+     "pitch": 0,
+     "len": 96
+    }
+   ]
+  },
+  {
+   "name": "A Milli",
+   "style": "2000s",
+   "source": "Lil Wayne - A Milli",
+   "url": "https://www.youtube.com/watch?v=xX-N3B8ulnI",
+   "bpm": 151.996,
+   "bars": 8,
+   "t0": 13.684,
+   "from_bar": 1,
+   "repeats": [
+    1,
+    9,
+    25,
+    33,
+    41,
+    49,
+    65,
+    73,
+    81,
+    89,
+    97,
+    105,
+    121
+   ],
+   "key": "G#1",
+   "root": 32,
+   "kit": "a-milli",
+   "kitRoot": 31.95,
+   "ev": [
+    {
+     "lane": "b808",
+     "tick": 0,
+     "vel": 110,
+     "pitch": 0,
+     "len": 144
+    },
+    {
+     "lane": "b808",
+     "tick": 145,
+     "vel": 110,
+     "pitch": 0,
+     "len": 144
+    },
+    {
+     "lane": "kick",
+     "tick": 192,
+     "vel": 127,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "snare",
+     "tick": 192,
+     "vel": 124,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "b808",
+     "tick": 289,
+     "vel": 110,
+     "pitch": 0,
+     "len": 192
+    },
+    {
+     "lane": "b808",
+     "tick": 482,
+     "vel": 110,
+     "pitch": 0,
+     "len": 144
+    },
+    {
+     "lane": "kick",
+     "tick": 576,
+     "vel": 121,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "snare",
+     "tick": 576,
+     "vel": 126,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "b808",
+     "tick": 626,
+     "vel": 110,
+     "pitch": 0,
+     "len": 143
+    },
+    {
+     "lane": "b808",
+     "tick": 769,
+     "vel": 110,
+     "pitch": 0,
+     "len": 144
+    },
+    {
+     "lane": "b808",
+     "tick": 913,
+     "vel": 110,
+     "pitch": 0,
+     "len": 144
+    },
+    {
+     "lane": "snare",
+     "tick": 960,
+     "vel": 123,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "b808",
+     "tick": 1057,
+     "vel": 110,
+     "pitch": 0,
+     "len": 192
+    },
+    {
+     "lane": "b808",
+     "tick": 1249,
+     "vel": 110,
+     "pitch": 0,
+     "len": 144
+    },
+    {
+     "lane": "kick",
+     "tick": 1344,
+     "vel": 118,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "snare",
+     "tick": 1344,
+     "vel": 127,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "b808",
+     "tick": 1394,
+     "vel": 110,
+     "pitch": 0,
+     "len": 192
+    },
+    {
+     "lane": "hat",
+     "tick": 1536,
+     "vel": 126,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "hat",
+     "tick": 1680,
+     "vel": 127,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "hat",
+     "tick": 1824,
+     "vel": 126,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "hat",
+     "tick": 1968,
+     "vel": 126,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "hat",
+     "tick": 2016,
+     "vel": 126,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "hat",
+     "tick": 2112,
+     "vel": 126,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "hat",
+     "tick": 2208,
+     "vel": 126,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "hat",
+     "tick": 2256,
+     "vel": 125,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "hat",
+     "tick": 2304,
+     "vel": 125,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "hat",
+     "tick": 2448,
+     "vel": 126,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "hat",
+     "tick": 2592,
+     "vel": 126,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "hat",
+     "tick": 2736,
+     "vel": 126,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "hat",
+     "tick": 2784,
+     "vel": 126,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "hat",
+     "tick": 2880,
+     "vel": 126,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "hat",
+     "tick": 2976,
+     "vel": 126,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "hat",
+     "tick": 3024,
+     "vel": 125,
+     "pitch": 0,
+     "len": 0
+    }
+   ]
+  },
+  {
+   "name": "Ice Cream Paint Job",
+   "style": "2000s",
+   "source": "Dorrough - Ice Cream Paint Job",
+   "url": "https://www.youtube.com/watch?v=0yfArN-e2OU",
+   "bpm": 90.0,
+   "bars": 4,
+   "t0": 14.7911,
+   "from_bar": 9,
+   "repeats": [
+    9,
+    13,
+    25,
+    33,
+    37,
+    49,
+    57,
+    61,
+    73,
+    81,
+    85
+   ],
+   "key": "C1",
+   "root": 24,
+   "kit": "ice-cream-paint-job",
+   "kitRoot": 24.05,
+   "ev": [
+    {
+     "lane": "b808",
+     "tick": 0,
+     "vel": 110,
+     "pitch": 7,
+     "len": 24
+    },
+    {
+     "lane": "kick",
+     "tick": 0,
+     "vel": 126,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "ohat",
+     "tick": 0,
+     "vel": 118,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "kick",
+     "tick": 24,
+     "vel": 124,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "ohat",
+     "tick": 24,
+     "vel": 75,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "hat",
+     "tick": 48,
+     "vel": 127,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "b808",
+     "tick": 93,
+     "vel": 110,
+     "pitch": 0,
+     "len": 36
+    },
+    {
+     "lane": "snare",
+     "tick": 96,
+     "vel": 125,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "hat",
+     "tick": 144,
+     "vel": 119,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "kick",
+     "tick": 144,
+     "vel": 124,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "b808",
+     "tick": 146,
+     "vel": 110,
+     "pitch": 0,
+     "len": 24
+    },
+    {
+     "lane": "kick",
+     "tick": 168,
+     "vel": 122,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "snare",
+     "tick": 168,
+     "vel": 45,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "b808",
+     "tick": 189,
+     "vel": 110,
+     "pitch": 0,
+     "len": 36
+    },
+    {
+     "lane": "hat",
+     "tick": 192,
+     "vel": 126,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "b808",
+     "tick": 237,
+     "vel": 110,
+     "pitch": 0,
+     "len": 36
+    },
+    {
+     "lane": "ohat",
+     "tick": 240,
+     "vel": 124,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "b808",
+     "tick": 285,
+     "vel": 110,
+     "pitch": 0,
+     "len": 36
+    },
+    {
+     "lane": "snare",
+     "tick": 288,
+     "vel": 127,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "b808",
+     "tick": 333,
+     "vel": 110,
+     "pitch": 7,
+     "len": 36
+    },
+    {
+     "lane": "hat",
+     "tick": 336,
+     "vel": 122,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "hat",
+     "tick": 384,
+     "vel": 120,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "kick",
+     "tick": 384,
+     "vel": 124,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "b808",
+     "tick": 386,
+     "vel": 110,
+     "pitch": 0,
+     "len": 36
+    },
+    {
+     "lane": "snare",
+     "tick": 408,
+     "vel": 45,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "b808",
+     "tick": 429,
+     "vel": 110,
+     "pitch": 0,
+     "len": 36
+    },
+    {
+     "lane": "hat",
+     "tick": 432,
+     "vel": 123,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "b808",
+     "tick": 477,
+     "vel": 110,
+     "pitch": 0,
+     "len": 36
+    },
+    {
+     "lane": "snare",
+     "tick": 480,
+     "vel": 123,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "b808",
+     "tick": 526,
+     "vel": 110,
+     "pitch": 0,
+     "len": 36
+    },
+    {
+     "lane": "hat",
+     "tick": 528,
+     "vel": 120,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "kick",
+     "tick": 528,
+     "vel": 119,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "kick",
+     "tick": 552,
+     "vel": 117,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "b808",
+     "tick": 573,
+     "vel": 110,
+     "pitch": 0,
+     "len": 36
+    },
+    {
+     "lane": "hat",
+     "tick": 576,
+     "vel": 121,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "b808",
+     "tick": 621,
+     "vel": 110,
+     "pitch": 0,
+     "len": 36
+    },
+    {
+     "lane": "ohat",
+     "tick": 624,
+     "vel": 127,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "b808",
+     "tick": 669,
+     "vel": 110,
+     "pitch": 0,
+     "len": 36
+    },
+    {
+     "lane": "snare",
+     "tick": 672,
+     "vel": 123,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "snare",
+     "tick": 696,
+     "vel": 89,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "b808",
+     "tick": 717,
+     "vel": 110,
+     "pitch": 8,
+     "len": 36
+    },
+    {
+     "lane": "hat",
+     "tick": 720,
+     "vel": 117,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "snare",
+     "tick": 744,
+     "vel": 94,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "hat",
+     "tick": 768,
+     "vel": 124,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "kick",
+     "tick": 768,
+     "vel": 122,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "b808",
+     "tick": 770,
+     "vel": 110,
+     "pitch": 0,
+     "len": 36
+    },
+    {
+     "lane": "kick",
+     "tick": 792,
+     "vel": 123,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "b808",
+     "tick": 813,
+     "vel": 110,
+     "pitch": 0,
+     "len": 36
+    },
+    {
+     "lane": "hat",
+     "tick": 816,
+     "vel": 125,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "b808",
+     "tick": 861,
+     "vel": 110,
+     "pitch": 0,
+     "len": 36
+    },
+    {
+     "lane": "snare",
+     "tick": 864,
+     "vel": 125,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "hat",
+     "tick": 912,
+     "vel": 123,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "kick",
+     "tick": 912,
+     "vel": 121,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "b808",
+     "tick": 913,
+     "vel": 110,
+     "pitch": 0,
+     "len": 36
+    },
+    {
+     "lane": "kick",
+     "tick": 936,
+     "vel": 127,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "b808",
+     "tick": 957,
+     "vel": 110,
+     "pitch": 0,
+     "len": 36
+    },
+    {
+     "lane": "hat",
+     "tick": 960,
+     "vel": 122,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "b808",
+     "tick": 1005,
+     "vel": 110,
+     "pitch": 0,
+     "len": 36
+    },
+    {
+     "lane": "ohat",
+     "tick": 1008,
+     "vel": 126,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "b808",
+     "tick": 1053,
+     "vel": 110,
+     "pitch": 0,
+     "len": 36
+    },
+    {
+     "lane": "snare",
+     "tick": 1056,
+     "vel": 122,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "b808",
+     "tick": 1101,
+     "vel": 110,
+     "pitch": 7,
+     "len": 36
+    },
+    {
+     "lane": "hat",
+     "tick": 1104,
+     "vel": 124,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "hat",
+     "tick": 1152,
+     "vel": 112,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "kick",
+     "tick": 1152,
+     "vel": 119,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "b808",
+     "tick": 1154,
+     "vel": 110,
+     "pitch": 0,
+     "len": 36
+    },
+    {
+     "lane": "kick",
+     "tick": 1176,
+     "vel": 120,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "snare",
+     "tick": 1176,
+     "vel": 45,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "b808",
+     "tick": 1197,
+     "vel": 110,
+     "pitch": 0,
+     "len": 36
+    },
+    {
+     "lane": "hat",
+     "tick": 1200,
+     "vel": 123,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "b808",
+     "tick": 1245,
+     "vel": 110,
+     "pitch": 0,
+     "len": 36
+    },
+    {
+     "lane": "snare",
+     "tick": 1248,
+     "vel": 125,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "hat",
+     "tick": 1296,
+     "vel": 121,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "kick",
+     "tick": 1296,
+     "vel": 124,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "b808",
+     "tick": 1297,
+     "vel": 110,
+     "pitch": 0,
+     "len": 36
+    },
+    {
+     "lane": "kick",
+     "tick": 1320,
+     "vel": 125,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "snare",
+     "tick": 1320,
+     "vel": 48,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "b808",
+     "tick": 1341,
+     "vel": 110,
+     "pitch": 0,
+     "len": 36
+    },
+    {
+     "lane": "hat",
+     "tick": 1344,
+     "vel": 122,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "b808",
+     "tick": 1390,
+     "vel": 110,
+     "pitch": 0,
+     "len": 36
+    },
+    {
+     "lane": "kick",
+     "tick": 1392,
+     "vel": 108,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "ohat",
+     "tick": 1392,
+     "vel": 122,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "kick",
+     "tick": 1440,
+     "vel": 109,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "snare",
+     "tick": 1440,
+     "vel": 116,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "b808",
+     "tick": 1442,
+     "vel": 110,
+     "pitch": 0,
+     "len": 36
+    },
+    {
+     "lane": "kick",
+     "tick": 1464,
+     "vel": 117,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "snare",
+     "tick": 1464,
+     "vel": 88,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "b808",
+     "tick": 1485,
+     "vel": 110,
+     "pitch": 7,
+     "len": 36
+    },
+    {
+     "lane": "snare",
+     "tick": 1488,
+     "vel": 91,
+     "pitch": 0,
+     "len": 0
+    },
+    {
+     "lane": "snare",
+     "tick": 1512,
+     "vel": 88,
+     "pitch": 0,
+     "len": 0
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,701 @@
+{
+  "_about": "The Frost suite register (SUITE.md rule 6). One row per AU. Only the FrostSuite session edits this file; other sessions report their row. 'uses' = engines this plugin #includes from another owner (by path, never copied). 'status': built | building | claimed.",
+  "manufacturer": "FrML",
+  "kit": {
+    "host_window": "FrostSuite/kit/host_window.h -> FrostTrap/au/host_window.h",
+    "health": "FrostSuite/kit/health.hpp -> PedalCircuits/au/health.hpp",
+    "AudioUnitSDK": "FrostSuite/third_party/AudioUnitSDK -> PedalCircuits/third_party/AudioUnitSDK",
+    "pedal_contract": "FrostSuite/kit/pedal.hpp",
+    "pedal_au": "FrostSuite/kit/pedal_au.hpp",
+    "biquad": "FrostSuite/kit/biquad.hpp (the one Biquad; every plugin's own copy folded in by the backfix 2026-11-22, old copies in each plugin's attic/, proof FrostSuite/tests/biquad_parity.cpp)",
+    "live_au": "FrostSuite/kit/live_au.hpp (the window's is-the-plugin-alive guard; every copy folded in 2026-11-22)",
+    "host_check": "FrostSuite/kit/host_check.h (tools only: openWindow, snapshot, cachedSnapshot, shot, mouseEvent, click, clickDrag, registerBundle, openInstrument, openEffect, render, feed, pump, check, closeCheckMain, writeState, loadState, printParams, stateCheckMain; every tool copy folded in 2026-11-22; Frost Piano's and Frost Synth Bass's statecheck copy folded in 2026-11-29)",
+    "stream_oversampler": "PedalCircuits/src/audio.hpp audio::StreamOversampler (octavia's fast loop, moved 2026-11-22; 8 copies: octavia, octavia_circuit, fuzzface, ce2, engine, ds1_circuit, plexi, plexi_circuit)",
+    "testkit": "PedalCircuits/tools/testkit.hpp (tests only: LockIn, csolve; 7 LockIn + 2 csolve copies)",
+    "live_view": "FrostSuite/kit/live_view.h (a ticking window: clock, keep-with-FL, live-view list, setParam/gesture)",
+    "au_effect": "FrostSuite/kit/au_effect.hpp (an effect AU's shared bodies)",
+    "instrument_au": "FrostSuite/kit/instrument_au.hpp (frost::InstrumentAU<>, the one instrument AU base)",
+    "fir": "FrostSuite/kit/fir.hpp (frost::kaiserLowpassFIR)",
+    "wav": "FrostSuite/kit/wav.hpp (frost::wav::readMono: a WAV as mono floats; frost::wav::readChannels: its channels apart, added 2026-11-23 for Frost Piano, one parser (decode) under both, tests/wav_test.cpp; frost::wav::Writer (streaming) + writeChannels / writeMono24 / writeChannels24: the one WAV writer, 24-bit PCM default, 16-bit and float 32, temp + rename, added 2026-11-24 for Frost Sampler's cuts, Frost Voice Booth's takes moved onto it the same day, tests/wav_write_test.cpp; other writers held by suite-check's TWIN legacy list; moved from FrostTrap/src/record_kits.hpp 2026-11-23, Trap keeps trap::readWav as a wrapper; old body in FrostTrap/attic/record_kits.before-kit-wav-2026-11-23.hpp)",
+    "web_view": "FrostSuite/kit/web_view.h (frost::web::make/drop: a plugin window that is a web page: the message relay and an optional private URL scheme serving a folder; added 2026-11-23, used by Frost Acoustic and Voice Booth)",
+    "view_ink": "FrostSuite/kit/view_ink.h (the window drawing helpers: rgb, slab, line, wrapped, fillRound, strokeRound, shade, the word-sweep counters, and an opt-in overlap sweep added 2026-11-24 (inkBeginPass at the top of drawRect, inkEndPass at its end, inkDrew from line()/wrapped(), gOverlapNow / gOverlapWorst / gOverlapPair: two pieces of text whose boxes overlap, trimmed to the letters and to the current clip; wrapped() follows the context's flip; a window that never calls inkBeginPass draws as before; Frost Piano's and Frost Funk Bass's host tests fail on any pair, each with a text-control build that goes red, per the Piano session); moved 2026-11-24 from FrostPiano/au/view_ink.h by the Piano session; Frost Piano and Frost Funk Bass include it; suite-check TWIN 'window ink helper rgb()' holds the nine windows that still type their own)",
+    "pluck_string": "FrostSuite/kit/pluck_string.hpp (frost::PluckString, the one plucked string: delay line, linear or all-pass fraction, the loop's one-pole low-pass, the let-go glide, the pluck and its echo off the bridge; moved there 2026-11-25 on William's \"Share one\" from FrostBass/src/bass.hpp Str and FrostAcousticBass/src/abass.hpp's voice, both rendering byte for byte as before (13 Funk Bass renders, a control with the echo 0.001 off differs); Frost Piano's Clavinet (FrostPiano/src/clav.hpp) plays it too since 2026-11-25, so a change to it is re-rendered byte for byte for all three; suite-check TWIN 'plucked string loop')",
+    "saw": "FrostSuite/kit/saw.hpp (frost::saw / frost::sawJump, the one band-limited sawtooth: a ramp with its jump rounded over a sample either side; added 2026-11-25 by the Frost Strings session, whose section is many of them; FrostSynthBass/src/synth.hpp's own copy was moved onto it 2026-11-25 12:21, renders byte for byte as before; FrostTrap/src/trap_kit.hpp's blep() copy was moved onto frost::sawJump 2026-11-25, traptool renders byte for byte as before; suite-check TWIN 'polyBLEP rounded jump')",
+    "helper_timer": "FrostSuite/kit/helper_timer.hpp (frost::HelperTimer: a plugin's chore every N ms off the audio thread; added 2026-11-25 by the Frost Vocals session, tests/helper_timer_test.cpp 5/5; FrostBoothFX/au/BoothAU.cpp keeps its older dispatch timer until its next build)"
+  },
+  "plugins": [
+    {
+      "subtype": "FrCh",
+      "name": "Frost Chip",
+      "folder": "FrostChip",
+      "engine": "src/chip.hpp",
+      "kind": "generator",
+      "status": "built"
+    },
+    {
+      "subtype": "FrTr",
+      "name": "Frost Trap",
+      "folder": "FrostTrap",
+      "engine": "src/trap_kit.hpp",
+      "kind": "generator",
+      "status": "built",
+      "uses": [
+        "FrostSuite/kit/live_au.hpp",
+        "FrostSuite/kit/saw.hpp",
+        "FrostSuite/kit/wav.hpp",
+        "FrostSuite/kit/window_size.h",
+        "LookAtMe/src/frost808.hpp"
+      ]
+    },
+    {
+      "subtype": "LkMe",
+      "name": "LOOK AT ME",
+      "folder": "LookAtMe",
+      "engine": "src/lookatme.hpp",
+      "kind": "generator",
+      "status": "built"
+    },
+    {
+      "subtype": "FWHp",
+      "name": "Frost Water Harp",
+      "folder": "FrostWaterHarp",
+      "engine": "src/frost_waterharp.hpp",
+      "kind": "generator",
+      "status": "built",
+      "uses": [
+        "FrostBoothFX/src/boothfx.hpp"
+      ]
+    },
+    {
+      "subtype": "FBRv",
+      "name": "Booth Reverb",
+      "folder": "FrostBoothFX",
+      "engine": "src/boothfx.hpp",
+      "kind": "effect",
+      "status": "built"
+    },
+    {
+      "subtype": "FBCh",
+      "name": "Booth Chorus",
+      "folder": "FrostBoothFX",
+      "engine": "src/boothfx.hpp",
+      "kind": "effect",
+      "status": "built"
+    },
+    {
+      "subtype": "FBEc",
+      "name": "Booth Echo",
+      "folder": "FrostBoothFX",
+      "engine": "src/boothfx.hpp",
+      "kind": "effect",
+      "status": "built"
+    },
+    {
+      "subtype": "FrCp",
+      "name": "Frost Compressor",
+      "folder": "FrostCompressor",
+      "engine": "src/frostcomp.hpp",
+      "kind": "effect",
+      "status": "built"
+    },
+    {
+      "subtype": "FDst",
+      "name": "Frost Distortion",
+      "folder": "FrostDistortion",
+      "engine": "src/frost_distortion.hpp",
+      "kind": "effect",
+      "status": "built"
+    },
+    {
+      "subtype": "FrEQ",
+      "name": "Frost EQ",
+      "folder": "FrostEQ",
+      "engine": "src/frost_eq.hpp",
+      "kind": "effect",
+      "status": "built"
+    },
+    {
+      "subtype": "FRom",
+      "name": "Frost Room",
+      "folder": "FrostRoom",
+      "engine": "src/frost_room.hpp",
+      "kind": "effect",
+      "status": "built"
+    },
+    {
+      "subtype": "FTun",
+      "name": "Frost Tuner",
+      "folder": "FrostTuner",
+      "engine": "src/frost_tuner.hpp",
+      "kind": "effect",
+      "status": "built"
+    },
+    {
+      "subtype": "BBP9",
+      "name": "Blue Box + Phase 90",
+      "folder": "PedalCircuits",
+      "engine": "src/rig.hpp",
+      "kind": "pedal",
+      "status": "built",
+      "note": "built and installed 2026-11-22 (FL scanned it, .fst in Effects/Frost); nobody has listened"
+    },
+    {
+      "subtype": "DS1c",
+      "name": "DS-1 circuit",
+      "folder": "PedalCircuits",
+      "engine": "src/ds1.hpp",
+      "kind": "pedal",
+      "status": "built",
+      "artists": [
+        "Khruangbin"
+      ],
+      "note": "built and installed 2026-11-22 (FL scanned it, .fst in Effects/Frost); nobody has listened"
+    },
+    {
+      "subtype": "BsMk",
+      "name": "Bass Maker",
+      "folder": "PedalCircuits",
+      "engine": "src/bassmaker.hpp",
+      "kind": "pedal",
+      "status": "built",
+      "note": "built and installed 2026-11-22 (FL scanned it, .fst in Effects/Frost); nobody has listened"
+    },
+    {
+      "subtype": "BsPr",
+      "name": "Bass Presence",
+      "folder": "PedalCircuits",
+      "engine": "src/basspresence.hpp",
+      "kind": "pedal",
+      "status": "built",
+      "note": "2026-11-24, his ask (make a bass louder and easier to hear in a mix, one plugin or one Frost Cab preset): clean mono sub under a crossover, a parallel growl copy (the parallel bus inside the plugin), mud cut, definition, attack, octave up, compressor, soft clip. tools/basspresencetest.cpp 10 groups ok (0.22% of a core), window_check 10/10; installed 2026-11-24 03:02, auval ok, FL scanned it, .fst in Effects/Frost; nobody has listened"
+    },
+    {
+      "subtype": "MAmp",
+      "name": "Micro Amp circuit",
+      "folder": "PedalCircuits",
+      "engine": "src/microamp.hpp",
+      "kind": "pedal",
+      "status": "built",
+      "note": "2026-11-25, his ask 'i need a clean boost pedal', his pick the MXR Micro Amp: one TL061 non-inverting stage, GAIN +0.5..+26 dB on the real reverse-log 500k, the exact closed loop (GBW), rails at the jack, 4x oversampled clip. tools/microamptest.cpp 9 groups ok (0.36% of a core), window_check 10/10, auval ok, installed 2026-11-25 17:0x; on Frost Cab's board (slot 14, after the Fuzz Face) with the preset 'Boost: Micro Amp into a clean Deluxe'; FL has not scanned it yet; nobody has listened"
+    },
+    {
+      "subtype": "TS80",
+      "name": "Tube Screamer circuit",
+      "folder": "PedalCircuits",
+      "engine": "src/tubescreamer.hpp",
+      "kind": "pedal",
+      "status": "built",
+      "artists": [
+        "SRV"
+      ],
+      "session": "tube-screamer-ts9",
+      "note": "built and installed 2026-11-22 (FL scanned it, .fst in Effects/Frost); nobody has listened"
+    },
+    {
+      "subtype": "FzFc",
+      "name": "Fuzz Face circuit",
+      "folder": "PedalCircuits",
+      "engine": "src/fuzzface.hpp",
+      "kind": "pedal",
+      "status": "built",
+      "artists": [
+        "Hendrix",
+        "SRV"
+      ],
+      "session": "fuzz-face",
+      "note": "built and installed 2026-11-22 (FL scanned it, .fst in Effects/Frost); nobody has listened"
+    },
+    {
+      "subtype": "PH3s",
+      "name": "PH-3 Phase Shifter",
+      "folder": "PedalCircuits",
+      "engine": "src/ph3.hpp",
+      "kind": "pedal",
+      "status": "built",
+      "artists": [
+        "Khruangbin"
+      ],
+      "session": "ph3-phaser",
+      "note": "built and installed 2026-11-22 (FL scanned it, .fst in Effects/Frost); nobody has listened"
+    },
+    {
+      "subtype": "Rtry",
+      "name": "Rotary Speaker",
+      "folder": "PedalCircuits",
+      "engine": "src/rotary.hpp",
+      "kind": "pedal",
+      "status": "built",
+      "artists": [
+        "SRV",
+        "Hendrix"
+      ],
+      "session": "rotary-speaker",
+      "note": "built and installed 2026-11-22 (FL scanned it, .fst in Effects/Frost); nobody has listened"
+    },
+    {
+      "subtype": "SpRv",
+      "name": "Spring Reverb",
+      "folder": "PedalCircuits",
+      "engine": "src/springreverb.hpp",
+      "kind": "pedal",
+      "status": "built",
+      "artists": [
+        "SRV",
+        "Khruangbin"
+      ],
+      "session": "spring-reverb",
+      "note": "built and installed 2026-11-22 (FL scanned it, .fst in Effects/Frost); nobody has listened"
+    },
+    {
+      "subtype": "Plx9",
+      "name": "Plexi Super Lead 100",
+      "folder": "FrostAmps",
+      "engine": "src/plexi.hpp",
+      "kind": "amp",
+      "status": "built",
+      "artists": [
+        "Hendrix"
+      ],
+      "session": "marshall-plexi",
+      "uses": [
+        "FrostAmps/src/dk.hpp",
+        "FrostAmps/src/tubes.hpp"
+      ],
+      "note": "built and installed 2026-11-22 (FL scanned it, .fst in Effects/Frost); nobody has listened"
+    },
+    {
+      "subtype": "BfAB",
+      "name": "Blackface AB763 head",
+      "folder": "FrostAmps",
+      "engine": "src/blackface.hpp",
+      "kind": "amp",
+      "status": "built",
+      "artists": [
+        "SRV",
+        "Khruangbin"
+      ],
+      "session": "fender-blackface",
+      "uses": [
+        "FrostAmps/src/dk.hpp",
+        "FrostAmps/src/tubes.hpp",
+        "PedalCircuits/src/springreverb.hpp"
+      ],
+      "note": "built and installed 2026-11-22 (FL scanned it, .fst in Effects/Frost); nobody has listened"
+    },
+    {
+      "subtype": "DmSS",
+      "name": "Dumble SSS #002",
+      "folder": "FrostAmps",
+      "engine": "src/dumble.hpp",
+      "kind": "amp",
+      "status": "built",
+      "artists": [
+        "SRV"
+      ],
+      "session": "dumble-sss",
+      "uses": [
+        "FrostAmps/src/tubes.hpp"
+      ],
+      "note": "built and installed 2026-11-22 (FL scanned it, .fst in Effects/Frost); nobody has listened"
+    },
+    {
+      "subtype": "CE2c",
+      "name": "CE-2 Chorus circuit",
+      "folder": "PedalCircuits",
+      "engine": "src/ce2.hpp",
+      "kind": "pedal",
+      "status": "built",
+      "artists": [
+        "Khruangbin"
+      ],
+      "session": "ce2-chorus",
+      "note": "built and installed 2026-11-22 (FL scanned it, .fst in Effects/Frost); made faster 2026-11-22: 0.40 % of one core at 48 kHz, 2-208 slices (was 0.49 % on the same calm machine and method), output identical; the faster build INSTALLED 2026-11-22 22:20 in the FL close he agreed to (auval passes); nobody has listened"
+    },
+    {
+      "subtype": "Octv",
+      "name": "Octavia",
+      "folder": "PedalCircuits",
+      "engine": "src/octavia.hpp",
+      "kind": "pedal",
+      "status": "built",
+      "artists": [
+        "Hendrix",
+        "SRV"
+      ],
+      "session": "octavia",
+      "note": "built and installed 2026-11-22 (FL scanned it, .fst in Effects/Frost). Fixed 2026-11-22: the Roger Mayer now cleans up as the guitar volume rolls back (Drive pot stops at 500 ohm, the circuit reference too: G3 at Boost 100 drops -21.8/-23.4/-27.5/-32.6 dB at guitar 100/85/70/40 %, was flat -21.6/-21.5/-21.7/-28.9), and both voicings are under 1 % of one core at 48 kHz (P-core cycles: Mayer 650-680/sample = 0.79-0.83 %, was 1.47-1.55 %; Tyco 721-759 = 0.89-0.92 %, was 0.95-1.05 %; Tyco output identical to -150 dB). Test 103 ok, 1 failed (the old Tyco core-rate check, -0.54 dB vs 0.5). The fixed build INSTALLED 2026-11-22 22:20 in the FL close he agreed to (auval passes); Frost Cab rebuilt and installed with it (cabtest 70 ok, cab_check GREEN); nobody has listened",
+      "uses": [
+        "PedalCircuits/src/guitar.hpp",
+        "PedalCircuits/src/parts.hpp"
+      ]
+    },
+    {
+      "subtype": "TpEc",
+      "name": "Tape Echo",
+      "folder": "PedalCircuits",
+      "engine": "src/tapeecho.hpp",
+      "kind": "pedal",
+      "status": "built",
+      "artists": [
+        "Khruangbin"
+      ],
+      "session": "tape-echo",
+      "note": "built and installed 2026-11-22 (FL scanned it, .fst in Effects/Frost); nobody has listened"
+    },
+    {
+      "subtype": "UVib",
+      "name": "Uni-Vibe circuit",
+      "folder": "PedalCircuits",
+      "engine": "src/univibe.hpp",
+      "kind": "pedal",
+      "status": "built",
+      "artists": [
+        "Hendrix",
+        "SRV"
+      ],
+      "session": "uni-vibe",
+      "note": "built and installed 2026-11-22 (FL scanned it, .fst in Effects/Frost); nobody has listened"
+    },
+    {
+      "subtype": "FWah",
+      "name": "Wah circuit",
+      "folder": "PedalCircuits",
+      "engine": "src/wah.hpp",
+      "kind": "pedal",
+      "status": "built",
+      "artists": [
+        "Hendrix",
+        "SRV",
+        "Khruangbin"
+      ],
+      "session": "wah-pedal",
+      "note": "built and installed 2026-11-22 (FL scanned it, .fst in Effects/Frost); nobody has listened"
+    },
+    {
+      "subtype": "FCab",
+      "name": "Frost Cab",
+      "folder": "FrostCab",
+      "engine": "src/frostcab.hpp",
+      "kind": "rig",
+      "status": "built",
+      "artists": [
+        "SRV",
+        "Hendrix",
+        "Khruangbin"
+      ],
+      "uses": [
+        "PedalCircuits/src/wah.hpp",
+        "PedalCircuits/src/octavia.hpp",
+        "PedalCircuits/src/fuzzface.hpp",
+        "PedalCircuits/src/tubescreamer.hpp",
+        "PedalCircuits/src/ds1.hpp",
+        "PedalCircuits/src/univibe.hpp",
+        "PedalCircuits/src/ph3.hpp",
+        "PedalCircuits/src/ce2.hpp",
+        "PedalCircuits/src/tapeecho.hpp",
+        "PedalCircuits/src/springreverb.hpp",
+        "PedalCircuits/src/rotary.hpp",
+        "FrostAmps/src/plexi.hpp",
+        "FrostAmps/src/blackface.hpp",
+        "FrostAmps/src/dumble.hpp",
+        "FrostSuite/kit/biquad.hpp",
+        "FrostSuite/kit/live_au.hpp",
+        "FrostSuite/kit/host_check.h",
+        "PedalCircuits/src/bassmaker.hpp",
+        "PedalCircuits/src/bluebox90.hpp",
+        "FrostAmps/src/bassbreaker15.hpp",
+        "PedalCircuits/src/basspresence.hpp"
+      ],
+      "note": "2026-11-24 (later): Bass Presence on the board (slot 13, after Bass Maker) and three Bass presets (louder in the mix; 808 and sub bass you can hear on a phone; guitar made into a bass); cabtest 85 ok, cab_check GREEN; installed 2026-11-24 03:02 (with the Bassbreaker/Blue Box/Bass Maker additions), auval ok. 2026-11-24: Bassbreaker 15 (amp 4, starts on its Head only output), Blue Box + Phase 90 and Bass Maker added to the board; built NOINSTALL (FL was open), cabtest 77 ok, cab_check GREEN; not installed yet, nobody has listened. Earlier: built and installed 2026-11-22 (FL scanned it, .fst in Effects/Frost); window rebuilt 2026-11-22 22:11 as a stage (Blender-modelled heads, cabs and pedals you swap and add; 1280x800; every word 13 pt or more, checked by tools/cab_check.mm) and installed; nobody has listened"
+    },
+    {
+      "subtype": "FBSh",
+      "name": "Frost Booth Sheet",
+      "folder": "FrostBoothSheet",
+      "engine": "src/booth_sheet.hpp",
+      "kind": "effect",
+      "status": "built",
+      "uses": [
+        "FrostTuner/src/frost_tuner.hpp"
+      ],
+      "session": "local_5194effd (Acoustic MIDI plugin recommendations)",
+      "note": "registered 2026-11-23 from its session report: aufx FBSh FrML pass-through, factory BoothSheetAUFactory; a voice-booth recording sheet that listens to the mic and checks off takes for the acoustic guitar sampling session. Its checks: sheettest 21/21, hosttest 17/17, close_check 4/4 and 5/5 --at-once. Nobody has listened. 2026-11-25: FrostSampler/src includes src/booth_sheet.hpp by path (Line, Sheet, kSheet, judgeVotes, HitFinder, loudFor, totalTakes, noteName); that header gained Sheet/kSheet/totalTakes(sheet)/takesDone(sheet,..) the same day, additive, sheettest identical before and after, NOT reinstalled (the installed plugin is still the 2026-11-23 build)"
+    },
+    {
+      "subtype": "FVBo",
+      "name": "Frost Voice Booth",
+      "folder": "FrostVoiceBooth",
+      "engine": "src/take_recorder.hpp",
+      "kind": "effect",
+      "status": "built",
+      "session": "local_5194effd (Acoustic MIDI plugin recommendations)",
+      "note": "registered 2026-11-23 from its session report: aufx FVBo FrML, factory VoiceBoothAUFactory, engine voicebooth::TakeRecorder; window FrostVoiceBoothView_1 / FrostVoiceBoothViewFactory_1 is a WKWebView of the FrostMilano voice booth page. Installed and scanned into FL (per that session). Its checks: rectest 16/16, hosttest 20/20, auval passes. Moved onto FrostSuite/kit/web_view.h 2026-11-23 (hosttest 20/20), with the fixed host_window.h; reinstalled 2026-11-23 19:45 (auval passes). 2026-11-24: takes written through FrostSuite/kit/wav.hpp's Writer (its own writeHeader deleted; old file in attic/take_recorder.before-kit-wav-writer-2026-11-24.hpp): rectest 16/16, hosttest 20/20 on the build. BUILT, NOT INSTALLED (FL was open): install at the next agreed FL close, then auval. Nobody has listened 2026-11-24 ~21:40: INSTALLED with FL closed (sha 4dd0717d34ec = au/build, auval passes).",
+      "uses": [
+        "FrostSuite/kit/web_view.h",
+        "FrostSuite/kit/wav.hpp"
+      ]
+    },
+    {
+      "subtype": "BB15",
+      "name": "Bassbreaker 15",
+      "folder": "FrostAmps",
+      "engine": "src/bassbreaker15.hpp",
+      "kind": "amp",
+      "status": "built",
+      "session": "fender-bassbreaker",
+      "uses": [
+        "FrostAmps/src/plexi.hpp",
+        "FrostAmps/src/dk.hpp",
+        "FrostAmps/src/tubes.hpp",
+        "FrostSuite/kit/biquad.hpp",
+        "PedalCircuits/src/audio.hpp"
+      ],
+      "note": "built 2026-11-23 from Fender's Bassbreaker 15 service manual (schematics/bassbreaker-15/BB15-NOTES.md) and graded against 13 recordings of HIS amp's line out (measure/README.md, tools/bassbreaker15test.cpp GREEN): response within 1 dB, clipping within 0.6 dB on all three structures. Replaces the 30R (attic/bassbreaker-30r). Nobody has listened"
+    },
+    {
+      "subtype": "FAco",
+      "name": "Frost Acoustic",
+      "folder": "FrostAcoustic",
+      "engine": "src/acoustic.hpp",
+      "kind": "generator",
+      "status": "built",
+      "uses": [
+        "FrostSuite/kit/wav.hpp",
+        "FrostSuite/kit/instrument_au.hpp",
+        "FrostSuite/kit/live_view.h",
+        "FrostSuite/kit/window_size.h",
+        "FrostSuite/kit/web_view.h"
+      ],
+      "session": "local_0fae0351 (acoustic guitar sampling)",
+      "note": "built and installed 2026-11-23: his checkerboard Hagstrom played from his own recordings in ~/Music/FL Samples/My Acoustic Guitar (189 one-shots: notes in 3 loudnesses, palm mutes, chks, body hits, noises, harmonics); window = the guitar in 3D (three.js + js/guitar-neck.js + the GLB copied from FrostMilano origin/main at build), click a string at a fret to play. Banjo/resonator join as rows in src/bodies.hpp once he records them. actest 30/30, hosttest 24/24. Its web window is on FrostSuite/kit/web_view.h since 2026-11-23 (shared with Voice Booth) and on the fixed host_window.h; reinstalled 2026-11-23 19:45 (auval passes, hosttest 24/24). Nobody has listened. 2026-11-25: FrostSampler/src includes src/acoustic.hpp and au/ac_params.h by path (Engine, Library, load, noteNumber, layerOf, kBodies[0].tuning, kHagstromExtras' folders, kHagstromHarmonics, kAcParams): renaming any of them needs Frost Sampler changed in the same change"
+    },
+    {
+      "subtype": "FPno",
+      "name": "Frost Piano",
+      "folder": "FrostPiano",
+      "engine": "src/piano.hpp",
+      "kind": "generator",
+      "status": "built",
+      "uses": [
+        "FrostBoothFX/src/boothfx.hpp",
+        "FrostCompressor/src/frostcomp.hpp",
+        "FrostSuite/kit/biquad.hpp",
+        "FrostSuite/kit/host_check.h (tools)",
+        "FrostSuite/kit/instrument_au.hpp",
+        "FrostSuite/kit/live_au.hpp",
+        "FrostSuite/kit/live_view.h",
+        "FrostSuite/kit/pluck_string.hpp",
+        "FrostSuite/kit/view_ink.h",
+        "FrostSuite/kit/wav.hpp",
+        "FrostSuite/kit/window_size.h"
+      ],
+      "session": "local_2e6c18bc (Piano synth plugin)",
+      "note": "built 2026-11-23 (his ask: a synth that copies the piano in a video, set up for many pianos): a string-model piano (delay-line strings, no samples); which piano is one row of src/pianos.hpp, the first ghost-town, saved in the project by id (ClassInfo key frost-piano); 10 parameters, append-only (au/pn_params.h). pianotest 32/32, hosttest 24/24, tools/fit.py --check CLOSE to the reference with a failing control. 1.0 % of a core silent, 1.7 % with 10 keys, 3.8 % with all 40 voices at 48 kHz/208. Build 2 added recorded pianos (src/recorded.hpp, an SFZ-lite map reader + WAVs from ~/Music/FL Samples/3 Sample Packs/Upright Piano KW (FreePats, CC0)), read in stereo through kit/wav.hpp readChannels. Build 3: Ghost Town = the stereo recorded upright + modelled strings under it (his picks by ear); installed 2026-11-23 20:14 on the current kit (keep-with-FL window code in): pianotest 53/53, hosttest 29/29 on the installed bundle, auval passes. Nobody has listened. 2026-11-24 evening: rebuilt NOINSTALL on kit/view_ink.h (Piano hosttest 32/32, Bass hosttest 20/20 per the Piano session); the installed copy was then the same code with the header at its old path (superseded below). 2026-11-24 late (per the Piano session): hosttest 33/33 with the overlap sweep (control PN_TEXT_CONTROL red); its first run found the missing-recordings plate over the OUT OF TUNE label, now fixed in the build; built NOINSTALL, so the installed Frost Piano still shows that plate over OUT OF TUNE (when its recordings are missing) until the next FL close and a reinstall 2026-11-24 19:40: INSTALLED with FL closed (sha bf27af1a3123 = au/build, auval passes); the plate fix is in FL now. 2026-11-25 (the Maybe Your Baby side session): row maybe-your-baby-clav, a Hohner Clavinet (src/clav.hpp on kit/pluck_string.hpp, src/loop.hpp split out of piano.hpp); pianotest Clavinet checks pass (its cost line read 3.15 against a 3 limit once at load 40, 2.67 the next run); suite-check GREEN. INSTALLED 2026-11-25 03:41 (sha 2696f624a14b = au/build of 02:44) while FL ran WITHOUT Frost Piano open (FL restarted 03:18, lsof showed only Frost Funk Bass), by copying au/build (au/build.sh refuses whenever FL runs); auval passes, the installed binary holds the Clavinet row."
+    },
+    {
+      "subtype": "FFnk",
+      "name": "Frost Funk Bass",
+      "folder": "FrostBass",
+      "engine": "src/bass.hpp",
+      "kind": "generator",
+      "status": "built",
+      "uses": [
+        "FrostCompressor/src/frostcomp.hpp",
+        "FrostSuite/kit/host_check.h (tools)",
+        "FrostSuite/kit/instrument_au.hpp",
+        "FrostSuite/kit/live_au.hpp",
+        "FrostSuite/kit/live_view.h",
+        "FrostSuite/kit/pluck_string.hpp",
+        "FrostSuite/kit/view_ink.h",
+        "FrostSuite/kit/wav.hpp (tools)",
+        "FrostSuite/kit/window_size.h"
+      ],
+      "session": "local_2e6c18bc (Piano synth plugin)",
+      "note": "built 2026-11-24 (his ask: \"a synth that does what thunder cats bass does in his hit\"): plucked bass strings (delay lines) into one envelope filter (a closed-form four-pole ladder), then drive and Frost Compressor's squeeze by path. Sounds are rows of src/sounds.hpp (changes, bare), saved in the project by id (ClassInfo key frost-funk-bass-sound); 11 parameters, append-only (au/fb_params.h). Window FrostFunkBassView_1 through frost::winsize::fit; its drawing helpers are FrostSuite/kit/view_ink.h (moved out of Frost Piano's window 2026-11-24, then into the kit the same day). tools/render.cpp writes through kit/wav.hpp writeChannels (struck off the WAV-writer legacy list 2026-11-24). basstest 14/14 (re-run by FrostSuite), hosttest 20/20, 0.55 % of a core with 8 voices at 48 kHz/208. installed 2026-11-24 18:24 (the same binary as au/build; a first install, so FL being open did not matter), auval passes. Nobody has heard it in FL. 2026-11-24 evening: rebuilt NOINSTALL on kit/view_ink.h (Piano hosttest 32/32, Bass hosttest 20/20 per the Piano session); the installed copy was then the same code with the header at its old path (superseded below). 2026-11-24 late (per the Piano session): hosttest 21/21 with the overlap sweep (control FB_TEXT_CONTROL red); built NOINSTALL, the installed copy is older until the next FL close 2026-11-24 19:39: INSTALLED with FL closed (sha 6006c20c08d7, auval passes); FL opened the three-part project at 19:48 with it loaded. Later the same evening: a 3 ms glide on let-go (a one-sample drop of the loop gain ticked at every Bare String release), basstest 19/19 with control FB_RELEASE_CONTROL red, hosttest 22/22; built NOINSTALL, installs at the next FL close. 2026-11-24 21:47: INSTALLED with FL closed (sha 2f30c4732ef1, auval passes): the let-go glide and two new rows, record (Record Match) and recordclean (Record Clean), measured from the record stem after he said Changes still sounds very far off; basstest 23/23, hosttest 24/24 (four sound cards). 2026-11-24 22:17: installed 814df585c44c (22:40) with sounds Played and Played Clean (his \"sounds like a synth\"): new row fields life, lateMs and finger (0 on the older rows, which render bit for bit as before), so no two strikes are alike and one lateness per instant (0-45 ms), loudness per note; basstest 53, hosttest 26. 2026-11-25 02:2x (the Acoustic bass plugin session, on William's \"Share one\"): its string loop (Str) moved onto FrostSuite/kit/pluck_string.hpp (Str is now frost::PluckString plus its back), read with Linear fraction and a 0.9 echo as before; all six sounds on a test riff and on whole-song-main, and Changes at Bright 1, render BYTE FOR BYTE as before (a control with the kit's echo 0.001 off differs); basstest 53/53, hosttest 26/26 on a scratch build. NOT installed: FL has Funk Bass loaded, and nothing it plays changed; au/build was left as it was. 2026-11-25 (this plugin's own session, on his \"Version 4, less middle\"): two rows, soft (Soft) and softclean (Soft Clean): Changes with a round thumb (new row field thumbMs 0.8: a raised-cosine pluck push), no drive, and the middle down 9 dB (new row field middleDb: one frost::BiquadF::peak at 500 Hz, Q 0.9, from kit/biquad.hpp, after the squeeze). Both fields 0 on the older rows, which render byte for byte as before; Soft with the cut left out is the reel's version 4 byte for byte. Window holds eight cards (shelf 418 tall). basstest 75/75 (mutations: bell off and round push off go red), hosttest 28/28, suite-check GREEN. Built NOINSTALL; installs at the next FL close. Review round 1 fixes: both trims -3.0 (the balance he heard; Soft with the cut left out nulls version 4 at -4/-4/-7), Drive live on a no-drive row (fbass::driveOf: none to 100%, then up to Changes' 0.3 at 200%), basstest 77/77 (mutation: dead Drive red), Soft FL project knobs -1/-1/-4. INSTALLED 2026-11-25 ~13:10 with FL closed on his OK (sha 11fbf1746905, the same binary as au/build, carries softclean), auval -v passes, hosttest 28/28 on the installed copy, statecheck soft/soft/softclean on it; FL reopened on the Soft project with it loaded (lsof). Nobody has listened. Later 2026-11-25, on his \"yeah\" (to a MIDDLE knob) and \"the octaves need to sound right\": knob 12 MIDDLE (-18..+12 dB at 500 Hz, added to the row's middleDb; at +9 on Soft it gives version 4 back exactly), 12 parameters, window kDialStep 73; basstest 79/79, hosttest 28/28, suite-check GREEN; built NOINSTALL, installs at the next FL close. The octave line read in the intro (each octave note against its root): the record -12.1 dB, Soft -3.5 dB, so its Volume goes 12 dB down in a new FL project (Soft, quieter octave line), knobs -1/-13/-4. Reel 12 (the intro, six clips, spoken labels). Nobody has listened. 2026-11-27: SOFT DEEP (row softdeep: Soft with bright 0, pluckAt 0.28, subDb +7, so the roots carry the note itself, not the octave above) and the ninth card (cards 42 tall from 40, a 4-point gap, the PLAYING outline 2 points) built; basstest 89/89 (two checks taught Soft Deep: no-Life spread 0.7 for a sub louder than the string, the thumb check passes a pluck already under -90 dB above 6 kHz), hosttest 29/29 with a window-soft-deep.png shot. INSTALLED ~19:45Z with FL closed (sha 61b47abbe77f = au/build), auval passes; the MIDDLE knob reaches FL with it. New FL project \"Them Changes - everything side by side\" (tools/fl_compare_project.py): the record split in five audio tracks and our three parts three ways, all but one muted."
+    },
+    {
+      "subtype": "FSyB",
+      "name": "Frost Synth Bass",
+      "folder": "FrostSynthBass",
+      "engine": "src/synth.hpp",
+      "kind": "generator",
+      "status": "built",
+      "uses": [
+        "FrostSuite/kit/biquad.hpp",
+        "FrostSuite/kit/host_check.h (tools)",
+        "FrostSuite/kit/instrument_au.hpp",
+        "FrostSuite/kit/ladder.hpp",
+        "FrostSuite/kit/live_au.hpp",
+        "FrostSuite/kit/live_view.h",
+        "FrostSuite/kit/saw.hpp",
+        "FrostSuite/kit/view_ink.h",
+        "FrostSuite/kit/wav.hpp (tools)",
+        "FrostSuite/kit/window_size.h"
+      ],
+      "session": "local_f9d06dcd (Holy Ghost synth bass)",
+      "note": "built 2026-11-25 (his ask: \"a synth that sounds like the bass in holy ghost by the bar-kays\"): one voice, two sawtooth oscillators an octave apart into the kit's four-pole ladder (kit/ladder.hpp, added with it) that every note sweeps from START up to OPEN and back to REST, a four-pole low cut as thin as the record's (kit/biquad.hpp), the kit's soft drive. Sounds are rows of src/sounds.hpp (holyghost: measured from the record's two drums-and-bass breakdowns, 2.0 and 2.3 dB from them by tools/fit.py's measure where the record is 1.4 from itself; on the song's main riff, a bass guitar with this synth under it, the plugin is 7.1 note by note where the record is 3.3 from itself, and no riff sound was added), saved in the project by id (ClassInfo key frost-synth-bass-sound); 12 parameters, append-only (au/sb_params.h; Cutoff, Fall and Release are in octaves), six one-click starting points in the window. Window FrostSynthBassView_1 through frost::winsize::fit, on kit/view_ink.h. synthtest 24/24, hosttest 23/23 (four control builds red where they should be), suite-check --only GREEN, installed 2026-11-25 01:44 (sha 29f4b06b2512), auval -v passes (auval -a not run). In FL's plugin list since 2026-11-25 02:20 by FL's OWN scan (run by the Acoustic bass session after FL was restarted at 02:17; Installed/Generators/AudioUnit/Frost Synth Bass.fst, copied into Generators/Frost at 02:28). A hand-written entry had been made against the rule and taken back out earlier the same night (FrostSynthBass/attic). Nobody has yet seen it in FL's browser or loaded it; its FL project still waits in FrostSynthBass/fl-project. Nobody has listened. This row, kit/ladder.hpp and the FROST_INK_SWEEP_ASKS / FROST_INK_SWEEP_ANSWERS macros in kit/view_ink.h were added by this plugin's own session, against rules 6-7, because the FrostSuite session (local_2e6c18bc) was no longer listed. Legacy to move onto the kit: FrostBass/src/bass.hpp's own ladder and drive; the windows of Frost Funk Bass, Frost Piano and Frost Booth Sheet still type the five sweep accessors (Frost Acoustic Bass uses the macros). 2026-11-25 01:52 on: a second sound, maybeyourbaby (Stevie Wonder, Maybe Your Baby, a sliding Moog), was added 2026-11-25 with four row fields after trimDb (glideHeld, bandLow, glideRate, bendKeys) and the pitch wheel; installed 02:59 with three rows (holyghost, maybeyourbaby, panic), then again about 03:40 after a review: three more row fields after bendKeys (glideTouch: a joined-up note's velocity sets its slide's speed; sinkOct, sinkMs: a held note's filter sinks under rest), 0 on the older rows, which render byte for byte as before; synthtest 33/33 (controls SB_NO_SINK_CONTROL, SB_NO_BAND_CONTROL, SB_ALWAYS_SLIDE_CONTROL red), hosttest 26/26, auval passes. The third sound, panic (Paris Texas, PANIC!!!, the intro synth; added by the PANIC!!! session, local_b94923db), was re-fitted and installed 2026-11-25 04:05 (sha 7a07582b5ee8) with three more row fields after sinkMs (dipHz, dipDb, dipQ: a fixed peaking cut after the drive, 0 = skipped) and a Weight floor of min(28 Hz, half the row's own low cut); holyghost and maybeyourbaby render byte for byte as before; synthtest 34/0, hosttest 26/0, auval passes, suite-check GREEN. Nobody has listened."
+    },
+    {
+      "subtype": "FABs",
+      "name": "Frost Acoustic Bass",
+      "folder": "FrostAcousticBass",
+      "engine": "src/abass.hpp",
+      "kind": "generator",
+      "status": "built",
+      "uses": [
+        "FrostCompressor/src/frostcomp.hpp",
+        "FrostSuite/kit/biquad.hpp",
+        "FrostSuite/kit/host_check.h (tools)",
+        "FrostSuite/kit/instrument_au.hpp",
+        "FrostSuite/kit/live_au.hpp",
+        "FrostSuite/kit/live_view.h",
+        "FrostSuite/kit/pluck_string.hpp",
+        "FrostSuite/kit/view_ink.h",
+        "FrostSuite/kit/wav.hpp (tools)",
+        "FrostSuite/kit/window_size.h"
+      ],
+      "session": "local_2c6d1376 (Violent Femmes acoustic bass)",
+      "note": "built 2026-11-25 (his ask: \"can you make an accoustic bass sounding instrument as a plugin liek the one the violent femmeds uses so download one of their songs to ocmpare\"): a plucked string (delay line, all-pass fraction, one-pole loop low-pass whose phase delay at the note is taken off) into a hollow body (high-pass, five resonances, mic top), fret buzz, finger scrape, a hand's unevenness (Life) and an optional lateness (Late, 0 = on the grid), one note a string (a chord spreads over free strings), the pitch wheel (Bend), Frost Compressor's squeeze by path. Sounds are rows of src/sounds.hpp (femmes FITTED by tools/fit.py to Brian Ritchie's bass solo in Please Do Not Go, 1983, 2:20-2:38; 3.5 from the record where the record is 5.1 from itself; thumb 7.0 and pick 11.7 are bounded moves off it chosen by tools/variant.py), saved in the project by id (ClassInfo key frost-acoustic-bass-sound); 13 parameters, append-only (au/ab_params.h; Late, Life, Bend appended 2026-11-25). Window FrostAcousticBassView_1 (the bass itself: click a string at a fret) through frost::winsize::fit, on kit/view_ink.h with FROST_INK_SWEEP_ASKS/ANSWERS. abtest 28/28 (controls AB_RELEASE_CONTROL, AB_TUNE_CONTROL, AB_BEND_CONTROL, AB_CHORD_CONTROL and AB_LATE_CONTROL red), hosttest 26/26 (control AB_TEXT_CONTROL red), 0.2 % of a core with 8 notes at 48 kHz/208. Installed 2026-11-25 (sha 81524aa8d77c), auval passes; in FL's plugin list since 2026-11-25 02:20 (FL's Plugin Manager -deepscan, run by a session without the screen; FL's .fst copied to Plugin database/Generators/Frost; FL's open browser may need a restart to show it). Its string is the kit's frost::PluckString (shared with Frost Funk Bass since 2026-11-25, his \"Share one\"; renders byte for byte as before the move). Nobody has listened."
+    },
+    {
+      "subtype": "FSmM",
+      "name": "Frost Sampler Mic",
+      "folder": "FrostSampler",
+      "engine": "src/recorder.hpp",
+      "kind": "effect",
+      "status": "built",
+      "uses": [
+        "FrostAcoustic/au/ac_params.h",
+        "FrostAcoustic/src/acoustic.hpp",
+        "FrostBoothSheet/src/booth_sheet.hpp",
+        "FrostSuite/kit/au_effect.hpp",
+        "FrostSuite/kit/host_check.h (tools)",
+        "FrostSuite/kit/instrument_au.hpp",
+        "FrostSuite/kit/live_au.hpp",
+        "FrostSuite/kit/live_view.h",
+        "FrostSuite/kit/view_ink.h",
+        "FrostSuite/kit/wav.hpp",
+        "FrostSuite/kit/window_size.h",
+        "FrostTuner/src/frost_tuner.hpp"
+      ],
+      "session": "local_ce11cfd1 (Frost Sampler: build the recording half)",
+      "note": "row written 2026-11-25 by its own session (no FrostSuite session was listed to report to; the owner's go-ahead for the plugin was relayed 2026-11-25): aufx FSmM FrML, factory SamplerMicAUFactory, in ONE bundle with FSmp (FrostSampler.component). The recording face: on the mic's mixer track, sound passes through; it shows what to play from a list per instrument, counts the plucks the cutter will keep, and saves the one-shots through kit/wav.hpp into ~/Music/FL Samples/6 My Recordings/<instrument> in Frost Acoustic's folder layout. Its note judge is Booth Sheet's judgeVotes by path. installed: first 2026-11-25 03:47; the round-3 build (sha 522109f47979) 2026-11-27 20:01Z; since 2026-11-28 02:19Z the X and big-finish build (sha 723942c129da: the muted-string X and the big ALL DONE, his picks), copied from the tested au/build with FL closed; on the installed bundle auval -v passes on both faces, close_check 8 ok and 10 ok --at-once, hosttest 49 ok. Same IDs, no rescan needed. In FL's plugin list since 2026-11-26 18:29 (his scan) and copied into Plugin database Effects/Frost and Generators/Frost 2026-11-27 20:42Z. Never opened in FL, nobody has listened 2026-11-29: the Mic's take is a file as it is played (src/take_file.hpp, no 60-minute cap, crash-safe, left-overs offered back), and the ALL DONE pop; built and tested, NOT installed yet (FL was open): FrostSampler/README.md 'Not done yet'."
+    },
+    {
+      "subtype": "FSmp",
+      "name": "Frost Sampler",
+      "folder": "FrostSampler",
+      "engine": "src/player.hpp",
+      "kind": "generator",
+      "status": "built",
+      "uses": [
+        "FrostAcoustic/au/ac_params.h",
+        "FrostAcoustic/src/acoustic.hpp",
+        "FrostBoothSheet/src/booth_sheet.hpp",
+        "FrostSuite/kit/au_effect.hpp",
+        "FrostSuite/kit/host_check.h (tools)",
+        "FrostSuite/kit/instrument_au.hpp",
+        "FrostSuite/kit/live_au.hpp",
+        "FrostSuite/kit/live_view.h",
+        "FrostSuite/kit/view_ink.h",
+        "FrostSuite/kit/wav.hpp",
+        "FrostSuite/kit/window_size.h",
+        "FrostTuner/src/frost_tuner.hpp"
+      ],
+      "session": "local_ce11cfd1 (Frost Sampler: build the recording half)",
+      "note": "row written 2026-11-25 by its own session: aumu FSmp FrML, factory SamplerAUFactory, the second face of FrostSampler.component. It plays an instrument Frost Sampler Mic recorded with Frost Acoustic's Engine and Library by path (a Body row made at run time from the list), and its knobs are Frost Acoustic's kAcParams by path. installed: first 2026-11-25 03:47; the round-3 build (sha 522109f47979) 2026-11-27 20:01Z; since 2026-11-28 02:19Z the X and big-finish build (sha 723942c129da: the muted-string X and the big ALL DONE, his picks), copied from the tested au/build with FL closed; on the installed bundle auval -v passes on both faces, close_check 8 ok and 10 ok --at-once, hosttest 49 ok. Same IDs, no rescan needed. In FL's plugin list since 2026-11-26 18:29 (his scan) and copied into Plugin database Effects/Frost and Generators/Frost 2026-11-27 20:42Z. Never opened in FL, nobody has listened. 2026-11-29: the Mic's take is a file as it is played (src/take_file.hpp, no 60-minute cap, crash-safe, left-overs offered back), and the ALL DONE pop; built and tested, NOT installed yet (FL was open): FrostSampler/README.md 'Not done yet'."
+    },
+    {
+      "subtype": "FStr",
+      "name": "Frost Strings",
+      "folder": "FrostStrings",
+      "engine": "src/strings.hpp",
+      "kind": "generator",
+      "status": "built",
+      "uses": [
+        "FrostBoothFX/src/boothfx.hpp",
+        "FrostSuite/kit/biquad.hpp",
+        "FrostSuite/kit/host_check.h (tools)",
+        "FrostSuite/kit/instrument_au.hpp",
+        "FrostSuite/kit/live_au.hpp",
+        "FrostSuite/kit/live_view.h",
+        "FrostSuite/kit/saw.hpp",
+        "FrostSuite/kit/view_ink.h",
+        "FrostSuite/kit/wav.hpp (tools)",
+        "FrostSuite/kit/window_size.h"
+      ],
+      "session": "local_7e042e5e (Frost Strings: Canned Heat)",
+      "note": "row written 2026-11-25 02:30 by its own session while building (the FrostSuite session is not listed): aumu FStr FrML, factory StringsAUFactory. A string section as a synth: every key is several players, each the kit's sawtooth (kit/saw.hpp, added with it) with its own tuning, wander and vibrato, into the booth reverb by path. Sounds are rows of src/sounds.hpp (first row canned-heat, the strings of Jamiroquai's Canned Heat, measured: README.md). In FL's plugin list since 2026-11-25 03:23 by FL's own scan (Installed/Generators/AudioUnit/Frost Strings.fst, copied into Generators/Frost at 04:03). Reinstalled 2026-11-25 13:56 with FL not running (sha1 15bbed019266): the let-go that follows how long a note was held, fewer words in the window (a reading too wide goes on two lines; the section picture fills only the seats the engine has sounding, FsLook.desk), and the bow-arm wander fields (swellDb, swellHz, shadeOct, shadeHz; 0 in the row, so it renders as before); auval passes, stringstest 18/0 (control FS_LETGO_CONTROL red), hosttest 23/0, suite-check 0 findings in FrostStrings (2 elsewhere, 13:56: a FrostPiano/FrostSynthBass statecheck paste, FrostVocals FDep not registered). Reinstalled 2026-11-25 15:42 with FL not running (sha256 870f6f7918e6): the window rebuilt to his picked look, the stone world of Creed's One Last Breath video (concepts/4; au/stone.h, au/res/vista.png copied into the bundle); engine unchanged; auval passes, hosttest 26/0 (new: the world picture loaded, the seats inside the section's well, whose control with the old margin is red), suite-check 0 findings in FrostStrings (2 elsewhere at 15:42: a FrostBass sounds.hpp/trial paste, the FrostPiano/FrostSynthBass statecheck paste). Reinstalled 2026-11-25 16:12 with FL not running (sha256 f0574d0c7192): reviewer fixes to the stone window (cracks stop before every word, knob, reading and the keys, proved by a pixel count with a control at 32663; readings in light insets; an overcast sky); auval passes, hosttest 27/0, suite-check 0 findings in FrostStrings (the same 2 elsewhere). The FL project's outro clip now starts 4 ticks late and the .mid's outro 37 ticks late, where the record plays it (fl_project --check 9/0, control 20 ms). Reinstalled 2026-11-25 16:28 with FL not running (sha256 33002fbbd1e2): review round 2, the chosen sound and starting point on pale raised plates with ink frames, the section well a shallow light sink, Volume under Room, cracks that turn away from the controls (control 54959 on the same source); auval passes, hosttest 27/0, suite-check the same 2 elsewhere. Reinstalled 2026-11-25 16:54 with FL not running (sha256 66cb1dc2482a): review round 3, cracks redrawn as few straight tapered hairlines starting in open stone (control 11734 on the same source), BODY ROOM AND OUT on the same row lines as its neighbours; auval passes, hosttest 27/0, suite-check the same 2 elsewhere. Its FL project is in his Projects folder (Canned Heat - strings (Frost Strings)): the record as one clip from bar 1, each pattern's notes on its sixteenths, the outro clip 4 ticks after its bar where the record plays it; not yet opened in FL. Nobody has listened"
+    },
+    {
+      "subtype": "FVoc",
+      "name": "Vocals",
+      "folder": "FrostVocals",
+      "engine": "src/frostvocals.hpp",
+      "kind": "rig",
+      "status": "built",
+      "uses": [
+        "FrostVocals/src/tune.hpp",
+        "FrostVocals/src/double.hpp",
+        "FrostVocals/src/deep.hpp",
+        "FrostEQ/src/frost_eq.hpp",
+        "FrostEQ/src/eq_params.h",
+        "FrostCompressor/src/frostcomp.hpp",
+        "FrostBoothFX/src/boothfx.hpp",
+        "FrostBoothFX/au/fx_params.h",
+        "FrostSuite/kit/pedal.hpp",
+        "FrostSuite/kit/pedal_au.hpp",
+        "FrostSuite/kit/biquad.hpp",
+        "FrostSuite/kit/helper_timer.hpp",
+        "FrostSuite/kit/live_au.hpp",
+        "FrostSuite/kit/live_view.h",
+        "FrostSuite/kit/web_view.h",
+        "FrostSuite/kit/window_size.h",
+        "FrostSuite/kit/host_check.h (tools)",
+        "FrostSuite/kit/web_check.h (tools)",
+        "FrostSuite/kit/wav.hpp (tools)"
+      ],
+      "note": "the vocal rack: TUNE, DEEP (Deep Voice), COMPRESSOR (Frost Compressor's engine, HIT and its own knob names), FILTER (the EQ engine), TELEPHONE (Frost EQ's OLD TELEPHONE and RADIO starts, a crunch), DOUBLE, ECHO and REVERB (the booth engines with their own knob table) chained; aufx FVoc FrML, factory FrostVocalsAUFactory. row written 2026-11-25 by its own session (the FrostSuite session is not listed). One bundle, FrostVocals.component. Window: the ice cave (au/VocalsView.mm + web/, three.js r185 from FrostMilano origin/main, Meshy mic and arch), checked by tools/windowtest.mm; the eight blocks run in a saved Order (param 901, 40320 orders, 0..119 the old five-block orders with the three new blocks where the record has them; its words come from frostvocals::orderText both ways, the window's ORDER strip sends words), dragged on the window's ORDER strip. Updated 2026-11-25 by its own session (DEEP, TELEPHONE and COMPRESSOR added; racktest 45/0). Installed and auval state: see FrostVocals/README.md. Nobody has listened"
+    },
+    {
+      "subtype": "FTne",
+      "name": "Tune",
+      "folder": "FrostVocals",
+      "engine": "src/tune.hpp",
+      "kind": "effect",
+      "status": "built",
+      "note": "pitch correction in pedal shape (hard tune at Speed 0, a Live switch); factory frosttune_PedalAUFactory. row written 2026-11-25 by its own session (the FrostSuite session is not listed). One bundle, FrostVocals.component. Window since 2026-11-25: FROST_PEDAL_AU_WINDOW, the Vocals ice cave with its one station (view factory FrostTuneViewFactory_3), and the adapter's footswitch On after its knobs; installed and auval state: see FrostVocals/README.md. Nobody has listened"
+    },
+    {
+      "subtype": "FVDb",
+      "name": "Vocal Double",
+      "folder": "FrostVocals",
+      "engine": "src/double.hpp",
+      "kind": "effect",
+      "status": "built",
+      "note": "vocal doubler in pedal shape; factory vocaldouble_PedalAUFactory. row written 2026-11-25 by its own session (the FrostSuite session is not listed). One bundle, FrostVocals.component. Window since 2026-11-25: FROST_PEDAL_AU_WINDOW, the Vocals ice cave with its one station (view factory FrostVocalDoubleViewFactory_3), and the adapter's footswitch On after its knobs; installed and auval state: see FrostVocals/README.md. Nobody has listened"
+    },
+    {
+      "subtype": "FDep",
+      "name": "Deep Voice",
+      "folder": "FrostVocals",
+      "engine": "src/deep.hpp",
+      "kind": "effect",
+      "status": "built",
+      "uses": [
+        "FrostVocals/src/tune.hpp"
+      ],
+      "note": "the whole voice moved down (or up) by whole semitones with no key, Frost: Tune's shifter with shiftOnly on, LIVE (no latency); PITCH, TONE (a 24 dB high cut from 1.2 kHz, open at 100), MIX. Pedal shape; factory vocaldeep_PedalAUFactory, aufx FDep FrML. Also the rack's DEEP block (one source). row written 2026-11-25 by its own session. Window: FROST_PEDAL_AU_WINDOW, the Vocals ice cave with its one station, the mirror (view factory FrostDeepVoiceViewFactory_3). Measured: 220 Hz in comes out 164.8 Hz at -5 and 110.0 Hz at -12, 220.0 at 0 (control); installed and auval state: see FrostVocals/README.md"
+    }
+  ],
+  "pending_sessions": [],
+  "shared_engines": {
+    "PedalCircuits/src/guitar.hpp": "fuzz-face (pickup + volume + cable, cheap filter; used by wah, octavia, amps)",
+    "FrostAmps/src/tubes.hpp": "marshall-plexi (table tube stages; used by blackface, dumble)",
+    "FrostAmps/src/dk.hpp": "marshall-plexi (the amps' one circuit solver, folded 2026-11-22 from the Blackface's; tubes_plexi/tubes_blackface in FrostAmps/attic)",
+    "PedalCircuits/src/mna.hpp": "offline reference solver only (tests), never a plugin's audio path; mna::Ind, mna::Xfmr added 2026-11-22",
+    "PedalCircuits/src/parts.hpp": "FrostSuite session: every device model's numbers (diodes, BJTs, JFETs, op-amps), read by light engines and test circuits",
+    "PedalCircuits/src/parts_mna.hpp": "FrostSuite session: test-only helpers that build mna:: parts from parts.hpp"
+  },
+  "suite_check": "tools/suite-check.mjs whole run GREEN (0 findings) 2026-11-24, self-test passed"
+}

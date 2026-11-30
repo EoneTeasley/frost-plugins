@@ -1,0 +1,39 @@
+Gucci Mane - Lemonade  ->  'Lemonade' (TRAP)
+grid: 141.999 BPM (refit on 323 hits, scatter 8.3 ms), backbeat on 3 (half-time), bar 1 at 0.190 s, 145 bars; loop = bars 69-72, averaged over 5 repeats (bars 57, 69, 79, 83, 121); 808 key G1
+GATE: 95 hit times over the repeats, 92% on a real hit, 11% of the stem's 95 drum onsets not played (34% of all 141 onsets), median offset -0.6 ms
+      not played, by sound: no cluster:22 cl11(unnamed):8 cl9(kick):7 cl7(unnamed):5 cl10(unnamed):2 cl14(kick):1 cl5(snare):1 cl1(snare):1
+      CONTROL (old invented beat on the same bars): 45% on a real hit, 79% not played
+      PASS (>= 3 repeats, >= 90% on a real hit, <= 20% of drum onsets not played, |offset| <= 10 ms, 15 points over the control)
+how each kind of hit was named (bands relative to the song's loudest cluster):
+  cluster  9:  131 hits  low 0.83 crack 0.02 hi 0.03 decay 0.14  raw hi/crack 0.30 low/crack 20.05 -> kick
+  cluster  7:   78 hits  low 0.01 crack 0.00 hi 0.01 decay 0.41  raw hi/crack 0.62 low/crack 0.99 -> ignored
+  cluster 14:   47 hits  low 0.80 crack 0.02 hi 0.03 decay 0.28  raw hi/crack 0.27 low/crack 18.25 -> kick
+  cluster  8:   40 hits  low 1.00 crack 0.03 hi 0.03 decay 0.12  raw hi/crack 0.17 low/crack 14.59 -> kick
+  cluster 11:   38 hits  low 0.29 crack 0.01 hi 0.02 decay 0.58  raw hi/crack 0.48 low/crack 21.10 -> ignored
+  cluster  4:   36 hits  low 0.07 crack 0.40 hi 0.40 decay 0.63  raw hi/crack 0.18 low/crack 0.08 -> snare
+  cluster  6:   32 hits  low 0.12 crack 0.01 hi 0.02 decay 0.28  raw hi/crack 0.45 low/crack 8.31 -> ignored
+  cluster 10:   23 hits  low 0.33 crack 0.01 hi 0.02 decay 0.87  raw hi/crack 0.52 low/crack 20.67 -> ignored
+  cluster 13:   20 hits  low 1.00 crack 0.02 hi 0.03 decay 0.68  raw hi/crack 0.26 low/crack 24.97 -> kick
+  cluster  1:   19 hits  low 0.07 crack 1.00 hi 1.00 decay 0.07  raw hi/crack 0.18 low/crack 0.03 -> snare
+  cluster  5:   19 hits  low 0.00 crack 0.33 hi 0.25 decay 1.36  raw hi/crack 0.13 low/crack 0.00 -> snare
+  cluster  3:    9 hits  low 0.00 crack 0.44 hi 0.30 decay 0.62  raw hi/crack 0.12 low/crack 0.00 -> snare
+  cluster 12:    5 hits  low 0.71 crack 0.13 hi 0.48 decay 0.02  raw hi/crack 0.70 low/crack 2.51 -> kick
+  cluster  2:    2 hits  low 0.25 crack 0.01 hi 0.01 decay 43.71  raw hi/crack 0.40 low/crack 16.39 -> ignored
+the loop, one line per drum, a character per 32nd ('|' = beat; X loud x normal . soft; 3 = a triplet hit):
+  kick  bar 1: |X-------|----x---|--------|x-------
+  kick  bar 2: |----X---|X-------|----x---|----X-X-
+  kick  bar 3: |x-------|----X---|----x---|--------
+  kick  bar 4: |--------|X-------|----x---|----x-x-
+  snare bar 1: |--------|--------|x-------|--------
+  snare bar 2: |--------|--------|X-------|--------
+  snare bar 3: |--------|--------|X-------|--------
+  snare bar 4: |--------|--------|x-------|--------
+  hat   bar 1: |--------|--------|--------|--------
+  hat   bar 2: |--------|--------|--------|--------
+  hat   bar 3: |--------|--------|--------|--------
+  hat   bar 4: |--------|--------|--------|--------
+  ohat  bar 1: |--------|--------|--------|--------
+  ohat  bar 2: |--------|--------|--------|--------
+  ohat  bar 3: |--------|--------|--------|--------
+  ohat  bar 4: |--------|--------|--------|--------
+  808: 0.00b +0 x2.88  2.88b +2 x2.38  5.25b +0 x1.38  6.62b -1 x1.25  8.00b +0 x2.88  10.88b +2 x2.25  13.12b +0 x1.25  14.38b +2 x0.38  14.75b -1 x1.25

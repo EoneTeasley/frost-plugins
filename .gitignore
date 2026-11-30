@@ -1,0 +1,14 @@
+build*/
+*.component
+*.dSYM
+*.o
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.aif
+*.aiff
+renders/
+reference/
+.DS_Store
+__pycache__/

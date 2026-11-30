@@ -1,0 +1,40 @@
+Dorrough - Ice Cream Paint Job  ->  'Ice Cream Paint Job' (2000s)
+grid: 90.000 BPM (refit on 881 hits, scatter 10.0 ms), backbeat on 2 & 4, bar 1 at 14.784 s, 102 bars; loop = bars 21-24, averaged over 10 repeats (bars 9, 17, 21, 25, 33, 49, 57, 69, 73, 81); 808 key C1
+GATE: 540 hit times over the repeats, 100% on a real hit, 4% of the stem's 436 drum onsets not played (15% of all 497 onsets), median offset -1.7 ms
+      not played, by sound: no cluster:42 cl12(unnamed):13 cl7(kick+snare):8 cl14(kick):5 cl5(snare):3 cl2(ohat):2 cl11(hat):1
+      CONTROL (old invented beat on the same bars): 73% on a real hit, 77% not played
+      PASS (>= 3 repeats, >= 90% on a real hit, <= 20% of drum onsets not played, |offset| <= 10 ms, 15 points over the control)
+how each kind of hit was named (bands relative to the song's loudest cluster):
+  cluster 11:  159 hits  low 0.32 crack 0.02 hi 0.72 decay 0.02  raw hi/crack 25.85 low/crack 5.28 -> hat
+  cluster  1:  136 hits  low 0.12 crack 1.00 hi 0.83 decay 0.13  raw hi/crack 0.67 low/crack 0.04 -> snare
+  cluster  6:  111 hits  low 0.73 crack 0.11 hi 0.68 decay 0.02  raw hi/crack 5.09 low/crack 2.54 -> hat+kick
+  cluster 13:   85 hits  low 1.00 crack 0.04 hi 0.01 decay 0.19  raw hi/crack 0.19 low/crack 8.40 -> kick
+  cluster 12:   79 hits  low 0.08 crack 0.01 hi 0.02 decay 0.25  raw hi/crack 2.49 low/crack 4.58 -> ignored
+  cluster  2:   67 hits  low 0.12 crack 0.06 hi 1.00 decay 0.52  raw hi/crack 14.36 low/crack 0.81 -> ohat
+  cluster 10:   62 hits  low 0.00 crack 0.02 hi 0.80 decay 0.01  raw hi/crack 27.36 low/crack 0.00 -> hat
+  cluster  7:   55 hits  low 0.46 crack 0.42 hi 0.44 decay 0.09  raw hi/crack 0.84 low/crack 0.41 -> kick+snare
+  cluster  3:   54 hits  low 0.78 crack 0.10 hi 0.74 decay 0.60  raw hi/crack 6.19 low/crack 3.00 -> kick+ohat
+  cluster  8:   49 hits  low 0.01 crack 0.21 hi 0.22 decay 0.07  raw hi/crack 0.86 low/crack 0.02 -> ignored
+  cluster  9:   49 hits  low 0.36 crack 0.06 hi 0.72 decay 0.10  raw hi/crack 9.54 low/crack 2.23 -> hat+kick
+  cluster 14:   47 hits  low 0.88 crack 0.05 hi 0.03 decay 0.34  raw hi/crack 0.50 low/crack 6.71 -> kick
+  cluster  5:   41 hits  low 0.18 crack 0.37 hi 0.44 decay 0.78  raw hi/crack 0.97 low/crack 0.19 -> snare
+  cluster  4:   38 hits  low 0.05 crack 0.40 hi 0.79 decay 0.51  raw hi/crack 1.60 low/crack 0.05 -> snare
+the loop, one line per drum, a character per 32nd ('|' = beat; X loud x normal . soft; 3 = a triplet hit):
+  kick  bar 1: |X-x-x---|----X-x-|--------|--------
+  kick  bar 2: |X-x-----|----X-X-|--------|--------
+  kick  bar 3: |X-x-----|----X-x-|--------|--------
+  kick  bar 4: |X-x-----|----X-x-|----X---|--X-----
+  snare bar 1: |--------|X-------|--------|X-------
+  snare bar 2: |--------|X-------|--------|X-------
+  snare bar 3: |--------|X-------|--------|x-------
+  snare bar 4: |--------|X-------|--------|X-x-X-x-
+  hat   bar 1: |----x---|----X---|X-------|----x---
+  hat   bar 2: |X---X---|----X---|X-------|----x---
+  hat   bar 3: |X---X---|----X---|X-------|----x---
+  hat   bar 4: |X---X---|----X---|x-------|--------
+  ohat  bar 1: |X-x-----|--------|----X---|--------
+  ohat  bar 2: |--------|--------|----X---|--------
+  ohat  bar 3: |--------|--------|----X---|--------
+  ohat  bar 4: |--------|--------|----X---|--------
+  hits kept off the straight grid (ticks of 96 a beat, + = late): hat +2 on 1, kick +2 on 1
+  808: 0.50b +0 x0.38  1.00b +0 x0.25  1.50b +0 x0.25  1.62b +0 x0.25  2.00b +0 x0.25  2.50b +0 x0.38  3.00b +0 x0.38  3.50b +7 x0.38  4.12b +0 x0.25  4.50b +0 x0.38  5.00b +0 x0.25  5.50b +0 x0.38  6.00b +0 x0.38  6.50b +0 x0.38  7.00b +0 x0.38  7.50b +8 x0.38  8.00b +0 x0.38  8.50b +0 x0.38  9.00b +0 x0.88  10.00b +0 x0.25  10.50b +0 x0.25  11.00b +0 x0.38  11.50b +7 x0.38  12.12b +0 x0.25  12.50b +0 x0.38  13.00b +0 x0.38  13.62b +0 x0.25  14.00b +0 x0.38  14.50b +0 x0.38  15.00b +0 x0.38  15.50b +7 x0.38

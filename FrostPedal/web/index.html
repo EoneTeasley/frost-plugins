@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>Frost Pedal</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <section id="stage">
+    <header>
+      <span class="ink sm">FROST PEDAL</span>
+      <button id="power" class="ink md" aria-pressed="true"><span class="dot"></span><span id="powerWord">ON</span></button>
+    </header>
+    <div id="sound">
+      <button class="ink arrow" id="prevSound" aria-label="Previous sound">◀</button>
+      <div id="soundName" class="ink md"></div>
+      <button class="ink arrow" id="nextSound" aria-label="Next sound">▶</button>
+    </div>
+    <div id="soundSub" class="ink sm dim"></div>
+    <div class="pick" id="ampRow"><span class="ink sm dim">AMP HEAD</span><button class="ink arrow sm" data-step="amp:-1">◀</button><span class="ink sm" id="ampName"></span><button class="ink arrow sm" data-step="amp:1">▶</button></div>
+    <div id="stack"></div>
+    <div class="pick" id="cabRow"><span class="ink sm dim">CABINET</span><button class="ink arrow sm" data-step="cab:-1">◀</button><span class="ink sm" id="cabName"></span><button class="ink arrow sm" data-step="cab:1">▶</button></div>
+  </section>
+  <section id="pedals"></section>
+  <section id="strip">
+    <div id="pieceHead"><div id="pieceSub" class="sm dim"></div><div id="pieceName" class="lg"></div></div>
+    <div id="knobs"></div>
+    <div id="foot">
+      <button id="save" class="md under">SAVE THIS SOUND</button>
+      <span id="status" class="sm dim"></span>
+    </div>
+  </section>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

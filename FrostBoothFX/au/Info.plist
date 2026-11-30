@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key><string>en</string>
+	<key>CFBundleExecutable</key><string>FrostBoothFX</string>
+	<key>CFBundleIdentifier</key><string>com.frostmilano.boothfx</string>
+	<key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+	<key>CFBundleName</key><string>FrostBoothFX</string>
+	<key>CFBundlePackageType</key><string>BNDL</string>
+	<key>CFBundleShortVersionString</key><string>1.0.0</string>
+	<key>CFBundleVersion</key><string>1.0.0</string>
+	<key>CFBundleSignature</key><string>????</string>
+	<key>AudioComponents</key>
+	<array>
+		<dict>
+			<key>type</key><string>aufx</string><key>subtype</key><string>FBRv</string><key>manufacturer</key><string>FrML</string>
+			<key>name</key><string>Frost: Booth Reverb</string>
+			<key>description</key><string>The DJ booth's reverb (like Fruity Reverb 2): a room built from noise, pre-delay, size, diffusion, decay, damping, cuts, early reflections, width</string>
+			<key>version</key><integer>65536</integer><key>factoryFunction</key><string>BoothReverbAUFactory</string>
+			<key>sandboxSafe</key><true/><key>tags</key><array><string>Effects</string><string>Reverb</string></array>
+		</dict>
+		<dict>
+			<key>type</key><string>aufx</string><key>subtype</key><string>FBCh</string><key>manufacturer</key><string>FrML</string>
+			<key>name</key><string>Frost: Booth Chorus</string>
+			<key>description</key><string>The DJ booth's chorus (like Fruity Chorus): three voices each swayed by its own LFO, spread across the sides, with a cross filter</string>
+			<key>version</key><integer>65536</integer><key>factoryFunction</key><string>BoothChorusAUFactory</string>
+			<key>sandboxSafe</key><true/><key>tags</key><array><string>Effects</string><string>Modulation</string></array>
+		</dict>
+		<dict>
+			<key>type</key><string>aufx</string><key>subtype</key><string>FBEc</string><key>manufacturer</key><string>FrML</string>
+			<key>name</key><string>Frost: Booth Echo</string>
+			<key>description</key><string>The DJ booth's echo (like Fruity Delay 2): normal, inverted stereo or ping pong, feedback, cutoff, time in steps of the song's tempo, stereo offset</string>
+			<key>version</key><integer>65536</integer><key>factoryFunction</key><string>BoothEchoAUFactory</string>
+			<key>sandboxSafe</key><true/><key>tags</key><array><string>Effects</string><string>Delay</string></array>
+		</dict>
+	</array>
+</dict>
+</plist>

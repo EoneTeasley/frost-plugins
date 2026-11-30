@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key><string>en</string>
+	<key>CFBundleExecutable</key><string>FrostPiano</string>
+	<key>CFBundleIdentifier</key><string>com.frostmilano.frostpiano</string>
+	<key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+	<key>CFBundleName</key><string>FrostPiano</string>
+	<key>CFBundlePackageType</key><string>BNDL</string>
+	<key>CFBundleShortVersionString</key><string>1.0.0</string>
+	<key>CFBundleVersion</key><string>1.0.0</string>
+	<key>CFBundleSignature</key><string>????</string>
+	<key>AudioComponents</key>
+	<array>
+		<dict>
+			<key>type</key><string>aumu</string>
+			<key>subtype</key><string>FPno</string>
+			<key>manufacturer</key><string>FrML</string>
+			<key>name</key><string>Frost: Frost Piano</string>
+			<key>description</key><string>A piano made of strings. Its pianos are a list; the first is Ghost Town, the haunted saloon upright</string>
+			<key>version</key><integer>65536</integer>
+			<key>factoryFunction</key><string>PianoAUFactory</string>
+			<key>sandboxSafe</key><true/>
+			<key>tags</key><array><string>Synthesizer</string></array>
+		</dict>
+	</array>
+</dict>
+</plist>

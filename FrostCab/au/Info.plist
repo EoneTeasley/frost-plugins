@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key><string>en</string>
+	<key>CFBundleExecutable</key><string>FrostCab</string>
+	<key>CFBundleIdentifier</key><string>com.frostmilano.frostcab</string>
+	<key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+	<key>CFBundleName</key><string>FrostCab</string>
+	<key>CFBundlePackageType</key><string>BNDL</string>
+	<key>CFBundleShortVersionString</key><string>1.0.0</string>
+	<key>CFBundleVersion</key><string>1.0.0</string>
+	<key>CFBundleSignature</key><string>????</string>
+	<key>AudioComponents</key>
+	<array>
+		<dict>
+			<key>type</key><string>aufx</string>
+			<key>subtype</key><string>FCab</string>
+			<key>manufacturer</key><string>FrML</string>
+			<key>name</key><string>Frost: Frost Cab</string>
+			<key>description</key><string>A whole guitar rig: the Frost pedals on a board, a Plexi, blackface, Bassbreaker or Dumble head, and five artist cabinets with a movable mic, or the rotary speaker. Presets for SRV, Hendrix and Khruangbin.</string>
+			<key>version</key><integer>65536</integer>
+			<key>factoryFunction</key><string>FrostCabAUFactory</string>
+			<key>sandboxSafe</key><true/>
+			<key>tags</key><array><string>Effects</string><string>Distortion</string></array>
+		</dict>
+	</array>
+</dict>
+</plist>

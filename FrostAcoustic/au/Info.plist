@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key><string>en</string>
+	<key>CFBundleExecutable</key><string>FrostAcoustic</string>
+	<key>CFBundleIdentifier</key><string>com.frostmilano.frostacoustic</string>
+	<key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+	<key>CFBundleName</key><string>FrostAcoustic</string>
+	<key>CFBundlePackageType</key><string>BNDL</string>
+	<key>CFBundleShortVersionString</key><string>1.0.0</string>
+	<key>CFBundleVersion</key><string>1.0.0</string>
+	<key>CFBundleSignature</key><string>????</string>
+	<key>AudioComponents</key>
+	<array>
+		<dict>
+			<key>type</key><string>aumu</string>
+			<key>subtype</key><string>FAco</string>
+			<key>manufacturer</key><string>FrML</string>
+			<key>name</key><string>Frost: Frost Acoustic</string>
+			<key>description</key><string>His checkerboard Hagstrom, recorded, played from the keys or by clicking the 3D guitar</string>
+			<key>version</key><integer>65536</integer>
+			<key>factoryFunction</key><string>AcousticAUFactory</string>
+			<key>sandboxSafe</key><true/>
+			<key>tags</key><array><string>Synthesizer</string></array>
+		</dict>
+	</array>
+</dict>
+</plist>

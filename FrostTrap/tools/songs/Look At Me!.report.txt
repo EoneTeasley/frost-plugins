@@ -1,0 +1,40 @@
+XXXTENTACION - Look At Me!  ->  'Look At Me!' (SOUNDCLOUD)
+grid: 138.998 BPM (refit on 361 hits, scatter 10.4 ms), backbeat on 3 (half-time), bar 1 at 12.075 s, 66 bars; loop = bars 61-64, averaged over 3 repeats (bars 53, 57, 61); 808 key F1
+GATE: 90 hit times over the repeats, 100% on a real hit, 3% of the stem's 94 drum onsets not played (14% of all 106 onsets), median offset -1.4 ms
+      not played, by sound: no cluster:8 cl2(ohat):3 cl6(unnamed):2 cl9(unnamed):1 cl8(unnamed):1
+      CONTROL (old invented beat on the same bars): 65% on a real hit, 73% not played
+      PASS (>= 3 repeats, >= 90% on a real hit, <= 20% of drum onsets not played, |offset| <= 10 ms, 15 points over the control)
+how each kind of hit was named (bands relative to the song's loudest cluster):
+  cluster 12:   63 hits  low 0.00 crack 0.07 hi 0.79 decay 0.00  raw hi/crack 9.38 low/crack 0.01 -> hat
+  cluster 11:   61 hits  low 0.00 crack 0.02 hi 0.78 decay 0.00  raw hi/crack 33.38 low/crack 0.02 -> hat
+  cluster  4:   45 hits  low 0.24 crack 1.00 hi 1.00 decay 0.12  raw hi/crack 0.89 low/crack 0.07 -> snare
+  cluster  2:   43 hits  low 0.00 crack 0.07 hi 0.90 decay 0.55  raw hi/crack 11.43 low/crack 0.01 -> ohat
+  cluster  1:   42 hits  low 1.00 crack 0.34 hi 0.39 decay 0.01  raw hi/crack 1.00 low/crack 0.82 -> kick
+  cluster 10:   40 hits  low 0.00 crack 0.01 hi 0.52 decay 0.01  raw hi/crack 86.93 low/crack 0.06 -> hat
+  cluster  8:   31 hits  low 0.00 crack 0.01 hi 0.01 decay 0.34  raw hi/crack 0.98 low/crack 0.03 -> ignored
+  cluster  9:   24 hits  low 0.00 crack 0.05 hi 0.03 decay 0.35  raw hi/crack 0.46 low/crack 0.00 -> ignored
+  cluster  5:   21 hits  low 0.00 crack 0.12 hi 0.84 decay 0.62  raw hi/crack 5.95 low/crack 0.01 -> ohat
+  cluster  3:   18 hits  low 0.78 crack 0.38 hi 0.63 decay 0.74  raw hi/crack 1.48 low/crack 0.58 -> kick
+  cluster 14:   18 hits  low 0.01 crack 0.03 hi 0.79 decay 0.02  raw hi/crack 21.56 low/crack 0.09 -> hat
+  cluster 13:   16 hits  low 0.00 crack 0.02 hi 0.64 decay 0.28  raw hi/crack 27.10 low/crack 0.01 -> hat
+  cluster  7:   15 hits  low 0.05 crack 0.71 hi 0.34 decay 0.34  raw hi/crack 0.43 low/crack 0.02 -> snare
+  cluster  6:    5 hits  low 0.03 crack 0.15 hi 0.05 decay 0.64  raw hi/crack 0.29 low/crack 0.06 -> ignored
+the loop, one line per drum, a character per 32nd ('|' = beat; X loud x normal . soft; 3 = a triplet hit):
+  kick  bar 1: |--------|X-------|--------|--------
+  kick  bar 2: |X-------|--------|--------|--------
+  kick  bar 3: |--------|X-------|--------|--------
+  kick  bar 4: |X-------|--------|--------|X-------
+  snare bar 1: |--------|--------|X-------|--------
+  snare bar 2: |--------|--------|X-------|--------
+  snare bar 3: |--------|--------|X-------|--------
+  snare bar 4: |--------|--------|X-------|--------
+  hat   bar 1: |X---X---|--------|----X---|X---X---
+  hat   bar 2: |----X---|--------|----X---|X---X---
+  hat   bar 3: |X---X---|--------|----X---|X---X---
+  hat   bar 4: |----X---|--------|----X---|----X---
+  ohat  bar 1: |--------|----x---|--------|--------
+  ohat  bar 2: |--------|X-------|--------|--------
+  ohat  bar 3: |--------|----x---|--------|--------
+  ohat  bar 4: |--------|X-------|--------|--------
+  hits kept off the straight grid (ticks of 96 a beat, + = late): hat +2 on 6, kick -2 on 2, ohat +3 on 1, snare -3 on 2
+  808: 0.00b +0 x1.25  1.25b +0 x11.12  12.38b +0 x2.88  15.25b +0 x0.75

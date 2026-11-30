@@ -1,0 +1,39 @@
+Chingy - Right Thurr  ->  'Right Thurr' (2000s)
+grid: 92.105 BPM (refit on 731 hits, scatter 7.1 ms), backbeat on 2 & 4, bar 1 at 0.542 s, 95 bars; loop = bars 56-59, averaged over 20 repeats (bars 1, 5, 9, 13, 17, 21, 25, 29, 33, 37, 41, 45, 56, 61, 65, 69, 73, 77, 81, 85); 808 key D2
+GATE: 800 hit times over the repeats, 100% on a real hit, 1% of the stem's 643 drum onsets not played (35% of all 986 onsets), median offset -2.5 ms
+      not played, by sound: no cluster:97 cl11(unnamed):70 cl2(unnamed):63 cl12(unnamed):43 cl13(unnamed):33 cl14(unnamed):32 cl9(hat+kick):2 cl4(kick):2
+      CONTROL (old invented beat on the same bars): 62% on a real hit, 75% not played
+      PASS (>= 3 repeats, >= 90% on a real hit, <= 20% of drum onsets not played, |offset| <= 10 ms, 15 points over the control)
+how each kind of hit was named (bands relative to the song's loudest cluster):
+  cluster  1:  179 hits  low 0.16 crack 1.00 hi 0.68 decay 0.26  raw hi/crack 0.17 low/crack 0.03 -> snare
+  cluster  8:  100 hits  low 0.24 crack 0.15 hi 1.00 decay 0.04  raw hi/crack 1.69 low/crack 0.32 -> hat
+  cluster  4:   98 hits  low 1.00 crack 0.16 hi 0.17 decay 0.10  raw hi/crack 0.26 low/crack 1.20 -> kick
+  cluster 10:   96 hits  low 0.88 crack 0.10 hi 0.73 decay 0.06  raw hi/crack 1.76 low/crack 1.68 -> hat+kick
+  cluster  6:   94 hits  low 0.06 crack 0.12 hi 0.87 decay 0.04  raw hi/crack 1.83 low/crack 0.09 -> hat
+  cluster  3:   87 hits  low 0.58 crack 0.20 hi 0.55 decay 0.12  raw hi/crack 0.68 low/crack 0.56 -> hat+kick
+  cluster 11:   80 hits  low 0.01 crack 0.20 hi 0.06 decay 0.04  raw hi/crack 0.07 low/crack 0.01 -> ignored
+  cluster  2:   73 hits  low 0.26 crack 0.20 hi 0.11 decay 4.01  raw hi/crack 0.13 low/crack 0.25 -> ignored
+  cluster 13:   53 hits  low 0.01 crack 0.01 hi 0.01 decay 0.52  raw hi/crack 0.20 low/crack 0.16 -> ignored
+  cluster 12:   51 hits  low 0.09 crack 0.02 hi 0.01 decay 0.59  raw hi/crack 0.12 low/crack 0.75 -> ignored
+  cluster 14:   44 hits  low 0.14 crack 0.02 hi 0.02 decay 0.27  raw hi/crack 0.21 low/crack 1.36 -> ignored
+  cluster  5:   31 hits  low 0.00 crack 0.14 hi 0.92 decay 0.08  raw hi/crack 1.63 low/crack 0.00 -> hat
+  cluster  7:   29 hits  low 0.27 crack 0.15 hi 0.88 decay 0.07  raw hi/crack 1.44 low/crack 0.36 -> hat
+  cluster  9:   17 hits  low 0.88 crack 0.09 hi 0.65 decay 0.07  raw hi/crack 1.87 low/crack 2.00 -> hat+kick
+the loop, one line per drum, a character per 32nd ('|' = beat; X loud x normal . soft; 3 = a triplet hit):
+  kick  bar 1: |X---x---|--------|----X---|--------
+  kick  bar 2: |X---X---|--------|----X---|--------
+  kick  bar 3: |X---x---|--------|----X---|--------
+  kick  bar 4: |X---x---|--------|----X---|--------
+  snare bar 1: |--------|x-------|--------|X-------
+  snare bar 2: |--------|x-------|--------|x-------
+  snare bar 3: |--------|x-------|--------|X-------
+  snare bar 4: |--------|x-------|--------|x-------
+  hat   bar 1: |----X---|--X-----|X-X-X---|--------
+  hat   bar 2: |----X---|--x-----|X-X-X---|--------
+  hat   bar 3: |----X---|--X-----|X-X-X---|--------
+  hat   bar 4: |----X---|--X-----|X-X-X---|--------
+  ohat  bar 1: |--------|--------|--------|--------
+  ohat  bar 2: |--------|--------|--------|--------
+  ohat  bar 3: |--------|--------|--------|--------
+  ohat  bar 4: |--------|--------|--------|--------
+  808: 0.12b +0 x0.75  1.50b +0 x0.62  2.88b +7 x0.25  3.00b -4 x0.50  3.50b -5 x0.62  4.12b +0 x0.62  5.50b +0 x0.62  6.75b +7 x0.25  7.12b +5 x0.25  7.25b +7 x0.25  7.50b -4 x0.62  8.12b +0 x0.25  8.25b +0 x0.62  9.12b -12 x0.25  9.50b +0 x0.62  12.00b +0 x0.75  12.88b -12 x0.50  13.50b +0 x0.62

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key><string>en</string>
+	<key>CFBundleExecutable</key><string>FrostTapeEcho</string>
+	<key>CFBundleIdentifier</key><string>com.frostmilano.tapeecho</string>
+	<key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+	<key>CFBundleName</key><string>FrostTapeEcho</string>
+	<key>CFBundlePackageType</key><string>BNDL</string>
+	<key>CFBundleShortVersionString</key><string>1.0.0</string>
+	<key>CFBundleVersion</key><string>1.0.0</string>
+	<key>CFBundleSignature</key><string>????</string>
+	<key>AudioComponents</key>
+	<array>
+		<dict>
+			<key>type</key><string>aufx</string>
+			<key>subtype</key><string>TpEc</string>
+			<key>manufacturer</key><string>FrML</string>
+			<key>name</key><string>Frost: Tape Echo</string>
+			<key>description</key><string>Maestro Echoplex EP-3 tape echo from its schematic, with Roland RE-201 echo-only head modes</string>
+			<key>version</key><integer>65536</integer>
+			<key>factoryFunction</key><string>tapeecho_PedalAUFactory</string>
+			<key>sandboxSafe</key><true/>
+			<key>tags</key><array><string>Effects</string><string>Delay</string></array>
+		</dict>
+	</array>
+</dict>
+</plist>

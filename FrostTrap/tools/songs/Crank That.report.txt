@@ -1,0 +1,39 @@
+Soulja Boy Tell'em - Crank That (Soulja Boy)  ->  'Crank That' (2000s)
+grid: 139.998 BPM (refit on 470 hits, scatter 7.9 ms), backbeat on 3 (half-time), bar 1 at 14.936 s, 130 bars; loop = bars 18-21, averaged over 6 repeats (bars 18, 22, 50, 54, 82, 86)
+GATE: 300 hit times over the repeats, 99% on a real hit, 0% of the stem's 264 drum onsets not played (2% of all 270 onsets), median offset -1.6 ms
+      not played, by sound: no cluster:6
+      CONTROL (old invented beat on the same bars): 58% on a real hit, 82% not played
+      PASS (>= 3 repeats, >= 90% on a real hit, <= 20% of drum onsets not played, |offset| <= 10 ms, 15 points over the control)
+how each kind of hit was named (bands relative to the song's loudest cluster):
+  cluster  4:  102 hits  low 0.01 crack 1.00 hi 0.39 decay 0.43  raw hi/crack 0.63 low/crack 0.00 -> snare
+  cluster 12:   85 hits  low 0.00 crack 0.03 hi 0.99 decay 0.01  raw hi/crack 46.87 low/crack 0.01 -> hat
+  cluster  1:   51 hits  low 0.76 crack 0.90 hi 0.20 decay 0.31  raw hi/crack 0.37 low/crack 0.30 -> kick+snare
+  cluster 13:   48 hits  low 0.00 crack 0.03 hi 1.00 decay 0.33  raw hi/crack 50.52 low/crack 0.01 -> ohat
+  cluster  9:   45 hits  low 1.00 crack 0.06 hi 0.01 decay 0.40  raw hi/crack 0.15 low/crack 6.22 -> kick
+  cluster 14:   41 hits  low 0.00 crack 0.08 hi 0.92 decay 0.40  raw hi/crack 19.18 low/crack 0.00 -> ohat
+  cluster  8:   36 hits  low 0.00 crack 0.01 hi 0.00 decay 0.69  raw hi/crack 0.20 low/crack 0.03 -> ignored
+  cluster  5:   28 hits  low 0.00 crack 0.29 hi 0.84 decay 0.47  raw hi/crack 4.68 low/crack 0.00 -> ohat
+  cluster  3:   27 hits  low 0.25 crack 0.38 hi 0.06 decay 0.58  raw hi/crack 0.25 low/crack 0.23 -> snare
+  cluster  2:   24 hits  low 0.00 crack 0.86 hi 0.09 decay 0.70  raw hi/crack 0.16 low/crack 0.00 -> snare
+  cluster  6:   17 hits  low 0.00 crack 0.69 hi 0.94 decay 0.47  raw hi/crack 2.26 low/crack 0.00 -> ohat+snare
+  cluster 11:   13 hits  low 0.00 crack 0.11 hi 0.96 decay 0.01  raw hi/crack 14.48 low/crack 0.01 -> hat
+  cluster  7:   12 hits  low 0.00 crack 0.28 hi 0.00 decay 0.79  raw hi/crack 0.01 low/crack 0.00 -> ignored
+  cluster 10:   11 hits  low 0.00 crack 0.12 hi 0.00 decay 0.55  raw hi/crack 0.06 low/crack 0.00 -> ignored
+the loop, one line per drum, a character per 32nd ('|' = beat; X loud x normal . soft; 3 = a triplet hit):
+  kick  bar 1: |X---X---|--------|--------|--------
+  kick  bar 2: |--------|--------|--------|--------
+  kick  bar 3: |--------|--------|--------|--------
+  kick  bar 4: |--------|--------|--------|--------
+  snare bar 1: |X---x---|--------|X-------|--------
+  snare bar 2: |--------|--------|X-------|--------
+  snare bar 3: |--------|--------|X-------|--------
+  snare bar 4: |--------|--------|X-------|--X-X-X-
+  hat   bar 1: |--------|X---X---|----X---|X---X---
+  hat   bar 2: |X---X---|--------|--------|--------
+  hat   bar 3: |X---X---|X---X---|----X---|X---X---
+  hat   bar 4: |X---X---|--------|--------|--------
+  ohat  bar 1: |X-------|--------|--------|--------
+  ohat  bar 2: |--------|x-X-X-X-|--X-X-X-|X-X-X-X-
+  ohat  bar 3: |--------|--------|--------|--------
+  ohat  bar 4: |--------|X-X-X-X-|--X-X-X-|X-X-X-X-
+  hits kept off the straight grid (ticks of 96 a beat, + = late): hat -2 on 5, kick +2 on 1, ohat +2 on 9, snap +2 on 6

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key><string>en</string>
+	<key>CFBundleExecutable</key><string>FrostDistortion</string>
+	<key>CFBundleIdentifier</key><string>com.frostmilano.frostdistortion</string>
+	<key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+	<key>CFBundleName</key><string>FrostDistortion</string>
+	<key>CFBundlePackageType</key><string>BNDL</string>
+	<key>CFBundleShortVersionString</key><string>1.0.0</string>
+	<key>CFBundleVersion</key><string>1.0.0</string>
+	<key>CFBundleSignature</key><string>????</string>
+	<key>AudioComponents</key>
+	<array>
+		<dict>
+			<key>type</key><string>aufx</string>
+			<key>subtype</key><string>FDst</string>
+			<key>manufacturer</key><string>FrML</string>
+			<key>name</key><string>Frost: Frost Distortion</string>
+			<key>description</key><string>Distortion for anything: warm, hard and lo-fi modes, a clay Frost that goes from a calm meadow to hell</string>
+			<key>version</key><integer>65536</integer>
+			<key>factoryFunction</key><string>DistortionAUFactory</string>
+			<key>sandboxSafe</key><true/>
+			<key>tags</key><array><string>Effects</string><string>Distortion</string></array>
+		</dict>
+	</array>
+</dict>
+</plist>

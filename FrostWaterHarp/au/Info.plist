@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key><string>en</string>
+	<key>CFBundleExecutable</key><string>FrostWaterHarp</string>
+	<key>CFBundleIdentifier</key><string>com.frostmilano.frostwaterharp</string>
+	<key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+	<key>CFBundleName</key><string>FrostWaterHarp</string>
+	<key>CFBundlePackageType</key><string>BNDL</string>
+	<key>CFBundleShortVersionString</key><string>1.0.0</string>
+	<key>CFBundleVersion</key><string>1.0.0</string>
+	<key>CFBundleSignature</key><string>????</string>
+	<key>AudioComponents</key>
+	<array>
+		<dict>
+			<key>type</key><string>aumu</string>
+			<key>subtype</key><string>FWHp</string>
+			<key>manufacturer</key><string>FrML</string>
+			<key>name</key><string>Frost: Frost Water Harp</string>
+			<key>description</key><string>A bowed waterphone: 37 ice rods round a bowl of sloshing water, in 3D you spin and bow</string>
+			<key>version</key><integer>65536</integer>
+			<key>factoryFunction</key><string>FrostWaterHarpAUFactory</string>
+			<key>sandboxSafe</key><true/>
+			<key>tags</key><array><string>Synthesizer</string></array>
+		</dict>
+	</array>
+</dict>
+</plist>

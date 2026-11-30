@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key><string>en</string>
+	<key>CFBundleExecutable</key><string>FrostVocals</string>
+	<key>CFBundleIdentifier</key><string>com.frostmilano.vocals</string>
+	<key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+	<key>CFBundleName</key><string>FrostVocals</string>
+	<key>CFBundlePackageType</key><string>BNDL</string>
+	<key>CFBundleShortVersionString</key><string>1.0.0</string>
+	<key>CFBundleVersion</key><string>1.0.0</string>
+	<key>CFBundleSignature</key><string>????</string>
+	<key>AudioComponents</key>
+	<array>
+		<dict>
+			<key>type</key><string>aufx</string><key>subtype</key><string>FVoc</string><key>manufacturer</key><string>FrML</string>
+			<key>name</key><string>Frost: Vocals</string>
+			<key>description</key><string>The vocal rack: tune, deep voice, compressor, filter, telephone, double, echo and reverb in one chain you can reorder, with starting points measured from records</string>
+			<key>version</key><integer>65536</integer><key>factoryFunction</key><string>FrostVocalsAUFactory</string>
+			<key>sandboxSafe</key><true/><key>tags</key><array><string>Effects</string><string>Vocal</string></array>
+		</dict>
+		<dict>
+			<key>type</key><string>aufx</string><key>subtype</key><string>FTne</string><key>manufacturer</key><string>FrML</string>
+			<key>name</key><string>Frost: Tune</string>
+			<key>description</key><string>Snaps a sung voice onto the notes of a key: hard tune at Speed 0, gentle above it, with a Live switch for singing through it</string>
+			<key>version</key><integer>65536</integer><key>factoryFunction</key><string>frosttune_PedalAUFactory</string>
+			<key>sandboxSafe</key><true/><key>tags</key><array><string>Effects</string><string>Pitch</string></array>
+		</dict>
+		<dict>
+			<key>type</key><string>aufx</string><key>subtype</key><string>FVDb</string><key>manufacturer</key><string>FrML</string>
+			<key>name</key><string>Frost: Vocal Double</string>
+			<key>description</key><string>One voice made to sound like a stack of takes: two or four copies, a few cents off and a little late, spread left and right</string>
+			<key>version</key><integer>65536</integer><key>factoryFunction</key><string>vocaldouble_PedalAUFactory</string>
+			<key>sandboxSafe</key><true/><key>tags</key><array><string>Effects</string><string>Vocal</string></array>
+		</dict>
+		<dict>
+			<key>type</key><string>aufx</string><key>subtype</key><string>FDep</string><key>manufacturer</key><string>FrML</string>
+			<key>name</key><string>Frost: Deep Voice</string>
+			<key>description</key><string>The whole voice moved down (or up) by a set number of semitones, no snapping to notes, with a tone control and a blend</string>
+			<key>version</key><integer>65536</integer><key>factoryFunction</key><string>vocaldeep_PedalAUFactory</string>
+			<key>sandboxSafe</key><true/><key>tags</key><array><string>Effects</string><string>Pitch</string></array>
+		</dict>
+	</array>
+</dict>
+</plist>

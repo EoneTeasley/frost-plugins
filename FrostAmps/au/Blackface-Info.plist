@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key><string>en</string>
+	<key>CFBundleExecutable</key><string>FrostBlackface</string>
+	<key>CFBundleIdentifier</key><string>com.frostmilano.blackface</string>
+	<key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+	<key>CFBundleName</key><string>FrostBlackface</string>
+	<key>CFBundlePackageType</key><string>BNDL</string>
+	<key>CFBundleShortVersionString</key><string>1.0.0</string>
+	<key>CFBundleVersion</key><string>1.0.0</string>
+	<key>CFBundleSignature</key><string>????</string>
+	<key>AudioComponents</key>
+	<array>
+		<dict>
+			<key>type</key><string>aufx</string>
+			<key>subtype</key><string>BfAB</string>
+			<key>manufacturer</key><string>FrML</string>
+			<key>name</key><string>Frost: Blackface AB763 head</string>
+			<key>description</key><string>Fender AB763 tube head from the schematics: Vibroverb / Super Reverb (6L6) or Deluxe Reverb (6V6), Normal and Vibrato channels, tone stack, roach tremolo, sag, reverb send/return. No speaker.</string>
+			<key>version</key><integer>65536</integer>
+			<key>factoryFunction</key><string>blackface_PedalAUFactory</string>
+			<key>sandboxSafe</key><true/>
+			<key>tags</key><array><string>Effects</string><string>Distortion</string></array>
+		</dict>
+	</array>
+</dict>
+</plist>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key><string>en</string>
+	<key>CFBundleExecutable</key><string>FrostSynthBass</string>
+	<key>CFBundleIdentifier</key><string>com.frostmilano.frostsynthbass</string>
+	<key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+	<key>CFBundleName</key><string>FrostSynthBass</string>
+	<key>CFBundlePackageType</key><string>BNDL</string>
+	<key>CFBundleShortVersionString</key><string>1.0.0</string>
+	<key>CFBundleVersion</key><string>1.0.0</string>
+	<key>CFBundleSignature</key><string>????</string>
+	<key>AudioComponents</key>
+	<array>
+		<dict>
+			<key>type</key><string>aumu</string>
+			<key>subtype</key><string>FSyB</string>
+			<key>manufacturer</key><string>FrML</string>
+			<key>name</key><string>Frost: Frost Synth Bass</string>
+			<key>description</key><string>A one-voice 1970s synth bass: two oscillators an octave apart into a low-pass that every note throws open</string>
+			<key>version</key><integer>65536</integer>
+			<key>factoryFunction</key><string>SynthBassAUFactory</string>
+			<key>sandboxSafe</key><true/>
+			<key>tags</key><array><string>Synthesizer</string></array>
+		</dict>
+	</array>
+</dict>
+</plist>

@@ -1,0 +1,78 @@
+/* FROST PEDAL -- the phone page. Laid out for a phone held upright (390 x 664) first, then on its side (844 x 390).
+   His rules: words over the picture are heavy lettering with an ink outline, never a box or a pill; no word under
+   13 px; on and off are told by lightness, shape and a word, never by colour alone. */
+:root { --ink: #0b0b0d; --paper: #fff; --dim: #d9d4cc; --floor: #0c0a0a; }
+* { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+html, body { height: 100%; background: var(--floor); color: var(--paper); overflow: hidden; overscroll-behavior: none; }
+body { font-family: "Avenir Next Condensed", "Roboto Condensed", "Arial Narrow", sans-serif; font-weight: 800; -webkit-user-select: none; user-select: none; }
+button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+.ink { color: var(--paper); -webkit-text-stroke: 4px var(--ink); paint-order: stroke fill; text-shadow: 2px 3px 0 #000; }
+.sm { font-size: 14px; letter-spacing: .5px; } .md { font-size: 17px; } .lg { font-size: 21px; }
+.dim { color: var(--dim); }
+.under { border-bottom: 4px solid var(--paper); padding-bottom: 2px; }
+.dot { display: inline-block; width: 12px; height: 12px; border-radius: 50%; background: var(--paper); border: 2px solid #000; margin-right: 5px; vertical-align: 0; }
+.off .dot, [aria-pressed="false"] .dot { background: #000; border-color: var(--paper); }
+
+#app { height: 100%; max-width: 560px; margin: 0 auto; display: flex; flex-direction: column; }
+
+/* ---- the stage: the wall, the sound, the amp head on its cabinet */
+#stage { flex: 1 1 auto; min-height: 0; position: relative; display: flex; flex-direction: column; background: #1a1210 center / cover no-repeat; }
+#stage::after { content: ""; position: absolute; inset: 0; background: linear-gradient(#0009 0, #0000 26%, #0000 78%, var(--floor) 100%); pointer-events: none; }
+#stage > * { position: relative; z-index: 1; }
+header { display: flex; justify-content: space-between; align-items: center; padding: 10px 14px 0; }
+#sound { display: flex; align-items: center; gap: 6px; padding: 4px 8px 0; }
+#soundName { flex: 1; text-align: center; line-height: 1.15; min-height: 40px; display: flex; align-items: center; justify-content: center; }
+.arrow { font-size: 22px; padding: 6px 8px; }
+.arrow.sm { font-size: 14px; padding: 6px 7px; }
+#soundSub { text-align: center; }
+.pick { display: flex; justify-content: center; align-items: center; gap: 2px; padding-top: 2px; }
+.pick .dim { margin-right: 6px; }
+#stack { flex: 1 1 auto; min-height: 60px; position: relative; overflow: hidden; }
+#stack img { position: absolute; display: block; }
+#stack .hit { position: absolute; }
+.sel-corners::before, .sel-corners::after { content: ""; position: absolute; top: -5px; width: 15px; height: 15px; border: 4px solid var(--paper); filter: drop-shadow(0 0 1px #000); pointer-events: none; }
+.sel-corners::before { left: -5px; border-right: 0; border-bottom: 0; }
+.sel-corners::after { right: -5px; border-left: 0; border-bottom: 0; }
+.hit.cab.sel-corners::before, .hit.cab.sel-corners::after { top: auto; bottom: -5px; border-top: 0; border-bottom: 4px solid var(--paper); }
+.empty { border: 3px dashed var(--paper); border-radius: 6px; display: flex; align-items: center; justify-content: center; text-align: center; }
+
+/* ---- the pedals on the floor */
+#pedals { flex: 0 0 auto; display: flex; gap: 2px; padding: 8px 8px 6px; overflow-x: auto; overflow-y: hidden; scrollbar-width: none; background: linear-gradient(#6b4632, #3a261c); }
+#pedals::-webkit-scrollbar { display: none; }
+.pedal { flex: 0 0 82px; display: flex; flex-direction: column; align-items: center; position: relative; }
+.pedal .pic { height: 66px; display: flex; align-items: flex-end; position: relative; }
+.pedal img { max-height: 66px; max-width: 76px; display: block; }
+.pedal.off img { filter: brightness(.62) saturate(.55); }
+.pedal .nm { font-size: 13px; line-height: 1.1; text-align: center; min-height: 29px; margin-top: 3px; display: flex; align-items: center; }
+.pedal .sw { font-size: 14px; padding: 4px 6px 2px; }
+
+/* ---- the strip: the picked piece's knobs */
+#strip { flex: 0 0 auto; padding: 8px 14px calc(8px + env(safe-area-inset-bottom)); background: var(--floor); }
+#pieceHead { line-height: 1.15; }
+#knobs { display: flex; gap: 12px; overflow-x: auto; overflow-y: hidden; padding: 8px 0 4px; min-height: 112px; scrollbar-width: none; align-items: flex-start; }
+#knobs::-webkit-scrollbar { display: none; }
+.knob { flex: 0 0 74px; text-align: center; }
+.knob .dial { width: 58px; height: 58px; border-radius: 50%; border: 5px solid #f1ede4; background: #1b1a1d; margin: 0 auto 4px; position: relative; touch-action: none; }
+.knob .dial::after { content: ""; position: absolute; left: 50%; top: 4px; width: 5px; height: 20px; margin-left: -2.5px; background: var(--paper); border-radius: 3px; transform-origin: 50% 20px; transform: rotate(var(--a, 0deg)); }
+.knob .lbl { font-size: 13px; line-height: 1.15; }
+.knob .val { font-size: 14px; }
+.choice { flex: 0 0 auto; min-width: 150px; text-align: center; padding-top: 8px; }
+.choice .row { display: flex; align-items: center; justify-content: center; gap: 4px; }
+.choice .val { font-size: 15px; min-width: 96px; }
+.choice .lbl { font-size: 13px; color: var(--dim); margin-top: 6px; }
+.toggle { flex: 0 0 auto; text-align: center; padding-top: 14px; min-width: 84px; }
+.note { font-size: 15px; font-weight: 600; color: var(--dim); padding-top: 12px; line-height: 1.3; }
+#foot { display: flex; justify-content: space-between; align-items: flex-end; gap: 10px; padding-top: 4px; }
+#save { white-space: nowrap; }
+#status { flex: 1; text-align: right; font-weight: 600; font-size: 13px; line-height: 1.2; }
+
+/* ---- the phone on its side: the stage on the left, the pedals and the knobs on the right */
+@media (orientation: landscape) and (max-height: 520px) {
+  #app { max-width: none; display: grid; grid-template-columns: 40% 60%; grid-template-rows: auto 1fr; }
+  #stage { grid-row: 1 / span 2; }
+  #pedals { grid-column: 2; padding-top: 10px; }
+  #strip { grid-column: 2; }
+  #soundName { min-height: 0; }
+  .pedal .pic, .pedal img { height: 56px; max-height: 56px; }
+  #knobs { min-height: 100px; }
+}

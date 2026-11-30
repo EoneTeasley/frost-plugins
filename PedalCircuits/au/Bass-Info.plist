@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key><string>en</string>
+	<key>CFBundleExecutable</key><string>FrostBassMaker</string>
+	<key>CFBundleIdentifier</key><string>com.frostmilano.bassmaker</string>
+	<key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+	<key>CFBundleName</key><string>FrostBassMaker</string>
+	<key>CFBundlePackageType</key><string>BNDL</string>
+	<key>CFBundleShortVersionString</key><string>1.0.0</string>
+	<key>CFBundleVersion</key><string>1.0.0</string>
+	<key>CFBundleSignature</key><string>????</string>
+	<key>AudioComponents</key>
+	<array>
+		<dict>
+			<key>type</key><string>aufx</string>
+			<key>subtype</key><string>BsMk</string>
+			<key>manufacturer</key><string>FrML</string>
+			<key>name</key><string>Frost: Bass Maker</string>
+			<key>description</key><string>Makes a guitar sound like a bass guitar: polyphonic octave down, thump, tone, sustain, growl</string>
+			<key>version</key><integer>65536</integer>
+			<key>factoryFunction</key><string>BassAUFactory</string>
+			<key>sandboxSafe</key><true/>
+			<key>tags</key><array><string>Effects</string><string>Pitch</string></array>
+		</dict>
+	</array>
+</dict>
+</plist>

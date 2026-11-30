@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key><string>en</string>
+	<key>CFBundleExecutable</key><string>FrostTrap</string>
+	<key>CFBundleIdentifier</key><string>com.frostmilano.frosttrap</string>
+	<key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+	<key>CFBundleName</key><string>FrostTrap</string>
+	<key>CFBundlePackageType</key><string>BNDL</string>
+	<key>CFBundleShortVersionString</key><string>1.0.0</string>
+	<key>CFBundleVersion</key><string>1.0.0</string>
+	<key>CFBundleSignature</key><string>????</string>
+	<key>AudioComponents</key>
+	<array>
+		<dict>
+			<key>type</key><string>aumu</string>
+			<key>subtype</key><string>FrTr</string>
+			<key>manufacturer</key><string>FrML</string>
+			<key>name</key><string>Frost: Frost Trap</string>
+			<key>description</key><string>Trap drum machine: a made-in-code trap kit with your own samples, and a library of trap, drill, Memphis, plugg, rage and hip hop rhythms that play with the song or drag into FL as MIDI</string>
+			<key>version</key><integer>65536</integer>
+			<key>factoryFunction</key><string>TrapAUFactory</string>
+			<key>sandboxSafe</key><true/>
+			<key>tags</key><array><string>Drums</string></array>
+		</dict>
+	</array>
+</dict>
+</plist>

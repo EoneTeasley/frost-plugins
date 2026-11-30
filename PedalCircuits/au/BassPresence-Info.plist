@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key><string>en</string>
+	<key>CFBundleExecutable</key><string>FrostBassPresence</string>
+	<key>CFBundleIdentifier</key><string>com.frostmilano.basspresence</string>
+	<key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+	<key>CFBundleName</key><string>FrostBassPresence</string>
+	<key>CFBundlePackageType</key><string>BNDL</string>
+	<key>CFBundleShortVersionString</key><string>1.0.0</string>
+	<key>CFBundleVersion</key><string>1.0.0</string>
+	<key>CFBundleSignature</key><string>????</string>
+	<key>AudioComponents</key>
+	<array>
+		<dict>
+			<key>type</key><string>aufx</string>
+			<key>subtype</key><string>BsPr</string>
+			<key>manufacturer</key><string>FrML</string>
+			<key>name</key><string>Frost: Bass Presence</string>
+			<key>description</key><string>Makes a bass louder and easier to hear in a mix: clean mono sub, a parallel growl copy, mud cut, definition and attack, octave up, compression</string>
+			<key>version</key><integer>65536</integer>
+			<key>factoryFunction</key><string>basspresence_PedalAUFactory</string>
+			<key>sandboxSafe</key><true/>
+			<key>tags</key><array><string>Effects</string><string>Dynamics</string></array>
+		</dict>
+	</array>
+</dict>
+</plist>

@@ -1,0 +1,39 @@
+Lil Wayne - A Milli  ->  'A Milli' (2000s)
+grid: 151.996 BPM (refit on 295 hits, scatter 12.2 ms), backbeat on 3 (half-time), bar 1 at 13.684 s, 132 bars; loop = bars 29-32, averaged over 10 repeats (bars 29, 37, 53, 69, 77, 85, 93, 101, 109, 125); 808 key G#1
+GATE: 160 hit times over the repeats, 100% on a real hit, 1% of the stem's 156 drum onsets not played (26% of all 325 onsets), median offset 4.4 ms
+      not played, by sound: cl6(unnamed):36 cl9(unnamed):18 no cluster:16 cl8(unnamed):8 cl5(unnamed):3 cl7(snare):1 cl3(unnamed):1
+      CONTROL (old invented beat on the same bars): 20% on a real hit, 81% not played
+      PASS (>= 3 repeats, >= 90% on a real hit, <= 20% of drum onsets not played, |offset| <= 10 ms, 15 points over the control)
+how each kind of hit was named (bands relative to the song's loudest cluster):
+  cluster  2:  178 hits  low 0.05 crack 0.63 hi 1.00 decay 0.01  raw hi/crack 1.30 low/crack 0.01 -> snare
+  cluster  6:   79 hits  low 0.02 crack 0.10 hi 0.12 decay 0.29  raw hi/crack 0.98 low/crack 0.02 -> ignored
+  cluster  9:   70 hits  low 0.03 crack 0.16 hi 0.20 decay 0.14  raw hi/crack 1.02 low/crack 0.02 -> ignored
+  cluster  8:   65 hits  low 0.04 crack 0.25 hi 0.32 decay 0.09  raw hi/crack 1.06 low/crack 0.01 -> ignored
+  cluster  7:   38 hits  low 0.05 crack 0.35 hi 0.48 decay 0.05  raw hi/crack 1.12 low/crack 0.01 -> snare
+  cluster 12:   38 hits  low 1.00 crack 1.00 hi 0.33 decay 0.13  raw hi/crack 0.27 low/crack 0.09 -> kick+snare
+  cluster 11:   31 hits  low 0.19 crack 0.19 hi 0.05 decay 0.83  raw hi/crack 0.23 low/crack 0.09 -> ignored
+  cluster 14:   24 hits  low 0.75 crack 0.67 hi 0.22 decay 0.30  raw hi/crack 0.27 low/crack 0.10 -> kick+snare
+  cluster  1:   23 hits  low 0.06 crack 0.64 hi 1.00 decay 0.01  raw hi/crack 1.28 low/crack 0.01 -> snare
+  cluster  4:   11 hits  low 0.00 crack 0.00 hi 0.00 decay 0.42  raw hi/crack 0.70 low/crack 0.13 -> ignored
+  cluster 13:   11 hits  low 0.44 crack 0.42 hi 0.13 decay 0.38  raw hi/crack 0.26 low/crack 0.09 -> kick+snare
+  cluster  5:    8 hits  low 0.00 crack 0.01 hi 0.00 decay 0.09  raw hi/crack 0.52 low/crack 0.02 -> ignored
+  cluster  3:    3 hits  low 0.04 crack 0.04 hi 0.02 decay 0.03  raw hi/crack 0.39 low/crack 0.08 -> ignored
+  cluster 10:    2 hits  low 0.00 crack 0.00 hi 0.00 decay 188.12  raw hi/crack 0.39 low/crack 0.06 -> ignored
+the loop, one line per drum, a character per 32nd ('|' = beat; X loud x normal . soft; 3 = a triplet hit):
+  kick  bar 1: |--------|--------|--------|--------
+  kick  bar 2: |--------|--------|--------|--------
+  kick  bar 3: |--------|--------|--------|--------
+  kick  bar 4: |--------|--------|--------|--------
+  snare bar 1: |x-------|----x---|--------|x-------
+  snare bar 2: |----X---|x-------|x-------|x---X---
+  snare bar 3: |X-------|----X---|--------|X-------
+  snare bar 4: |----X---|x-------|x-------|x---X---
+  hat   bar 1: |--------|--------|--------|--------
+  hat   bar 2: |--------|--------|--------|--------
+  hat   bar 3: |--------|--------|--------|--------
+  hat   bar 4: |--------|--------|--------|--------
+  ohat  bar 1: |--------|--------|--------|--------
+  ohat  bar 2: |--------|--------|--------|--------
+  ohat  bar 3: |--------|--------|--------|--------
+  ohat  bar 4: |--------|--------|--------|--------
+  808: 0.00b +0 x1.25

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key><string>en</string>
+	<key>CFBundleExecutable</key><string>FrostEQ</string>
+	<key>CFBundleIdentifier</key><string>com.frostmilano.frosteq</string>
+	<key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+	<key>CFBundleName</key><string>FrostEQ</string>
+	<key>CFBundlePackageType</key><string>BNDL</string>
+	<key>CFBundleShortVersionString</key><string>1.0.0</string>
+	<key>CFBundleVersion</key><string>1.0.0</string>
+	<key>CFBundleSignature</key><string>????</string>
+	<key>AudioComponents</key>
+	<array>
+		<dict>
+			<key>type</key><string>aufx</string>
+			<key>subtype</key><string>FrEQ</string>
+			<key>manufacturer</key><string>FrML</string>
+			<key>name</key><string>Frost: Frost EQ</string>
+			<key>description</key><string>24-band EQ: hold a band to hear only what it touches, live spectrum, 808 and kick helper, mid/side, dynamic bands, clean master mode</string>
+			<key>version</key><integer>65536</integer>
+			<key>factoryFunction</key><string>EqAUFactory</string>
+			<key>sandboxSafe</key><true/>
+			<key>tags</key><array><string>Effects</string><string>Equalizer</string></array>
+		</dict>
+	</array>
+</dict>
+</plist>

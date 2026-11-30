@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key><string>en</string>
+	<key>CFBundleExecutable</key><string>FrostCE2</string>
+	<key>CFBundleIdentifier</key><string>com.frostmilano.ce2</string>
+	<key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+	<key>CFBundleName</key><string>FrostCE2</string>
+	<key>CFBundlePackageType</key><string>BNDL</string>
+	<key>CFBundleShortVersionString</key><string>1.0.0</string>
+	<key>CFBundleVersion</key><string>1.0.0</string>
+	<key>CFBundleSignature</key><string>????</string>
+	<key>AudioComponents</key>
+	<array>
+		<dict>
+			<key>type</key><string>aufx</string>
+			<key>subtype</key><string>CE2c</string>
+			<key>manufacturer</key><string>FrML</string>
+			<key>name</key><string>Frost: CE-2 Chorus circuit</string>
+			<key>description</key><string>The BOSS CE-2 Chorus simulated from its schematic: MN3007 bucket brigade clocked by the MN3101 oscillator, swept by the triangle LFO</string>
+			<key>version</key><integer>65536</integer>
+			<key>factoryFunction</key><string>ce2_PedalAUFactory</string>
+			<key>sandboxSafe</key><true/>
+			<key>tags</key><array><string>Effects</string><string>Modulation</string></array>
+		</dict>
+	</array>
+</dict>
+</plist>
